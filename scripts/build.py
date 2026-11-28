@@ -39,7 +39,7 @@ def main():
 <th scope="row" data-label="Registry site"><span class="facility">{esc(r['facility'])}</span><span class="place">{esc(r['city'])}, {esc(r['country'])}</span><span class="score">{r['score']}/6 <span class="muted">({esc(breakdown)})</span></span></th>
 <td data-label="Registered infection endpoint"><a href="{esc(r['source_url'])}">{esc(r['nct_id'])}</a><span class="trial-title">{esc(r['title'])}</span><span class="endpoint">{esc(first['measure'])}</span><span class="window">{esc(first['time_frame'])}</span></td>
 <td data-label="Other relevant outcomes"><ul class="outcomes">{endpoints}</ul></td>
-<td data-label="Activity and contact"><span>{esc(status)}</span><span class="muted">Study: {esc(r['status'].replace('_',' ').lower())}<br>Updated {esc(r['updated'])}</span><span class="contact">{contact}</span><a class="contact-link" href="{esc(r['source_url'])}#contacts-and-locations">Registry contact details</a></td>
+<td data-label="Activity and contact"><span>{esc(status)}</span><br><span class="muted">Study: {esc(r['status'].replace('_',' ').lower())}<br>Updated {esc(r['updated'])}</span><span class="contact">{contact}</span><a class="contact-link" href="{esc(r['source_url'])}#contacts-and-locations">Registry contact details</a></td>
 </tr>''')
     # Recommendations are generated from the ranking, not hand-picked hospital rows.
     recs = []

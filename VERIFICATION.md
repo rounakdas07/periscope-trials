@@ -12,4 +12,6 @@
 - All 15 combinations of the five recipients and three context lines preserve the supplied outreach template and fit within 300 characters, counting the URL and newlines.
 - Public analytical outputs omit email addresses and phone-number fields; contact routes point to the original public registry.
 
-Live deployment and browser rendering are checked separately after publication.
+The public repository and live GitHub Pages brief were checked in the browser on 28 November 2026. The published page displays all 39 ranked rows without JavaScript, with the top-three recommendations, source links, method and author note immediately present. The desktop layout was visually checked and has no horizontal overflow. Mobile-specific rendering was not separately exercised.
+
+The published download link contains the embedded cleaned CSV and names it `periscope-trials.csv`. Its payload was validated locally against the cleaned file. The cloud browser's download check could not complete because its file-acquisition policy does not allow data URLs; an end-to-end browser download is therefore not claimed.
