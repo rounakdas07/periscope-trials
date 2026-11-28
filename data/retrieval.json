@@ -1,0 +1,35 @@
+{
+  "source": "https://clinicaltrials.gov/api/v2/studies",
+  "query": {
+    "format": "json",
+    "query.term": "\"surgical site infection\" OR \"postoperative infection\" OR \"post-operative infection\" OR \"postsurgical infection\"",
+    "pageSize": 1000,
+    "countTotal": "true",
+    "sort": "StudyFirstPostDate:desc"
+  },
+  "started_utc": "2026-11-28T18:24:30.490582+00:00",
+  "pages": [
+    {
+      "index": 0,
+      "url": "https://clinicaltrials.gov/api/v2/studies?format=json&query.term=%22surgical+site+infection%22+OR+%22postoperative+infection%22+OR+%22post-operative+infection%22+OR+%22postsurgical+infection%22&pageSize=1000&countTotal=true&sort=StudyFirstPostDate%3Adesc",
+      "records": 1000,
+      "sha256": "4eb41806541a092e8c8e59dce014158925b798e1dda8af1426bfb837f8fecaa3"
+    },
+    {
+      "index": 1,
+      "url": "https://clinicaltrials.gov/api/v2/studies?format=json&query.term=%22surgical+site+infection%22+OR+%22postoperative+infection%22+OR+%22post-operative+infection%22+OR+%22postsurgical+infection%22&pageSize=1000&sort=StudyFirstPostDate%3Adesc&pageToken=ZVNj7o2Elu8o3lpyRc3zv7LumpOQJJxuY_ag1PUemD6SuP08FCfCFPPW_9NL0SI",
+      "records": 1000,
+      "sha256": "f6e1d186d8a2a49b5d6da7465b9c14400c3c1b679d8226130e9751eadeb1432e"
+    },
+    {
+      "index": 2,
+      "url": "https://clinicaltrials.gov/api/v2/studies?format=json&query.term=%22surgical+site+infection%22+OR+%22postoperative+infection%22+OR+%22post-operative+infection%22+OR+%22postsurgical+infection%22&pageSize=1000&sort=StudyFirstPostDate%3Adesc&pageToken=ZVNj7o2Elu8o3lpyRc3zv7LumpOQJJxuYfmh2fYelD6SuP08FCfCF_HT9NRN1yI",
+      "records": 684,
+      "sha256": "21d12f080bf968ba7bcf5dca3cd4461c15de85d426a9e0318dbe683ac7269dad"
+    }
+  ],
+  "reported_total": 2684,
+  "retrieved_records": 2684,
+  "finished_utc": "2026-11-28T18:24:46.473863+00:00",
+  "complete": true
+}

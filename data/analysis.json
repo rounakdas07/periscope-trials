@@ -1,0 +1,4411 @@
+{
+  "stats": {
+    "records_pulled": 2684,
+    "duplicate_studies": 0,
+    "unique_studies": 2684,
+    "studies_passing_endpoint_screen": 10,
+    "study_drop_reasons": {
+      "No explicitly named infection endpoint with a 30-day window": 226,
+      "Not recruiting, ongoing or completed: pending/unknown/stopped excluded": 168,
+      "Adult patient population not established or healthy volunteers allowed": 64,
+      "No additional named Healthplus outcome: stay/readmission/ICU/diagnosis time": 23,
+      "No location in EU/EEA, UK or Switzerland": 16,
+      "Completed study has missing, old or future completion date": 3,
+      "Ongoing label but estimated study completion has passed": 34,
+      "Dental procedure outside inpatient surgical focus": 4,
+      "Not an interventional trial or explicitly prospective observational study": 26,
+      "Treating an established implant/bone/endocardial infection or peritonitis": 7,
+      "Record update older than one year, missing or future-dated": 434,
+      "First posted outside 2023–28 Nov 2026 or date missing": 1669
+    },
+    "site_drop_reasons": {
+      "Outside EU/EEA, UK or Switzerland": 6,
+      "Facility field contains an individual with qualifications": 1,
+      "Duplicate study–facility–city–country row": 1
+    },
+    "site_rows_kept": 39,
+    "unique_sites": 39,
+    "unique_studies_kept": 10,
+    "countries": 10,
+    "missing_named_contact": 0,
+    "missing_site_status": 13,
+    "recruiting_sites": 25,
+    "uk_sites": 1,
+    "as_of": "2026-11-28",
+    "source_retrieved": "2026-11-28T18:24:46.473863+00:00",
+    "sample_seed": 20261128,
+    "study_endpoint_counts": {
+      "readmission": 4,
+      "length_of_stay": 9,
+      "icu_admission": 0,
+      "diagnosis_timing": 0
+    }
+  },
+  "ranked_sites": [
+    {
+      "nct_id": "NCT07823530",
+      "title": "Bioelectrical Response to Preoperative Hydration in Colorectal Surgery",
+      "status": "RECRUITING",
+      "first_posted": "2026-09-16",
+      "updated": "2026-11-25",
+      "sponsor": "University Hospital of Split",
+      "completion": "2033-09-30",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[4]",
+            "measure": "Surgical-Site Infection",
+            "time_frame": "Through postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[9]",
+            "measure": "Number of Participants With Hospital Readmission",
+            "time_frame": "Through postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[7]",
+            "measure": "Length of Hospital Stay",
+            "time_frame": "From colon or rectal resection through discharge from the hospitalization during which the resection was performed, up to 90 days after surgery"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT07823530",
+      "facility": "University Hospital of Split, Department of Surgery",
+      "city": "Split",
+      "country": "Croatia",
+      "site_status": "RECRUITING",
+      "contact_name": "Petra Nizeteo, MD",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 4,
+      "site_key": "university hospital of split department of surgery|split|Croatia",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT07823530"
+      ],
+      "rank": 1
+    },
+    {
+      "nct_id": "NCT05964140",
+      "title": "The MANTRA Trial (MANdibular TRauma and Antibiotic Use)",
+      "status": "RECRUITING",
+      "first_posted": "2023-07-27",
+      "updated": "2026-01-22",
+      "sponsor": "East Lancashire Hospitals NHS Trust",
+      "completion": "2027-12-31",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.primaryOutcomes[0]",
+            "measure": "Surgical Site Infection",
+            "time_frame": "30 days"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[3]",
+            "measure": "Hospital readmission",
+            "time_frame": "30 days"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[1]",
+            "measure": "Length of hospital stay",
+            "time_frame": "14 days, 30 days, 180 days"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT05964140",
+      "facility": "East Lancashire Hospitals NHS Trust",
+      "city": "Blackburn",
+      "country": "United Kingdom",
+      "site_status": "RECRUITING",
+      "contact_name": "Panayiotis Kyzas",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "east lancashire hospitals nhs trust|blackburn|United Kingdom",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT05964140"
+      ],
+      "rank": 2
+    },
+    {
+      "nct_id": "NCT05966961",
+      "title": "Novosyn® CHD vs Polyglactin 910 Suture to Close Wounds After Emergency or Elective Laparotomy or Laparoscopic Surgery",
+      "status": "RECRUITING",
+      "first_posted": "2023-08-01",
+      "updated": "2026-11-18",
+      "sponsor": "Aesculap AG",
+      "completion": "2028-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.primaryOutcomes[0]",
+            "measure": "Frequency of surgical site infection (superficial (A1) and deep (A2)",
+            "time_frame": "until 30 days + 5 days after surgery."
+          },
+          {
+            "field": "outcomesModule.secondaryOutcomes[4]",
+            "measure": "Incidence of SSI (superficial (A1), deep (A2) and organ space (A3)) stratified by wound class",
+            "time_frame": "until 30 days + 5 days after surgery"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[1]",
+            "measure": "Length of hospital stay",
+            "time_frame": "until discharge (approximately 10 days after surgery)"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT05966961",
+      "facility": "ASL TO5",
+      "city": "Chieri",
+      "country": "Italy",
+      "site_status": "RECRUITING",
+      "contact_name": "Caneparo, Dr.",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "asl to5|chieri|Italy",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT05966961"
+      ],
+      "rank": 3
+    },
+    {
+      "nct_id": "NCT05966961",
+      "title": "Novosyn® CHD vs Polyglactin 910 Suture to Close Wounds After Emergency or Elective Laparotomy or Laparoscopic Surgery",
+      "status": "RECRUITING",
+      "first_posted": "2023-08-01",
+      "updated": "2026-11-18",
+      "sponsor": "Aesculap AG",
+      "completion": "2028-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.primaryOutcomes[0]",
+            "measure": "Frequency of surgical site infection (superficial (A1) and deep (A2)",
+            "time_frame": "until 30 days + 5 days after surgery."
+          },
+          {
+            "field": "outcomesModule.secondaryOutcomes[4]",
+            "measure": "Incidence of SSI (superficial (A1), deep (A2) and organ space (A3)) stratified by wound class",
+            "time_frame": "until 30 days + 5 days after surgery"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[1]",
+            "measure": "Length of hospital stay",
+            "time_frame": "until discharge (approximately 10 days after surgery)"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT05966961",
+      "facility": "Fondazione Ospedale Evangelico Betania",
+      "city": "Naples",
+      "country": "Italy",
+      "site_status": "RECRUITING",
+      "contact_name": "Sonja Chiappeta, Dr.",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "fondazione ospedale evangelico betania|naples|Italy",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT05966961"
+      ],
+      "rank": 4
+    },
+    {
+      "nct_id": "NCT05966961",
+      "title": "Novosyn® CHD vs Polyglactin 910 Suture to Close Wounds After Emergency or Elective Laparotomy or Laparoscopic Surgery",
+      "status": "RECRUITING",
+      "first_posted": "2023-08-01",
+      "updated": "2026-11-18",
+      "sponsor": "Aesculap AG",
+      "completion": "2028-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.primaryOutcomes[0]",
+            "measure": "Frequency of surgical site infection (superficial (A1) and deep (A2)",
+            "time_frame": "until 30 days + 5 days after surgery."
+          },
+          {
+            "field": "outcomesModule.secondaryOutcomes[4]",
+            "measure": "Incidence of SSI (superficial (A1), deep (A2) and organ space (A3)) stratified by wound class",
+            "time_frame": "until 30 days + 5 days after surgery"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[1]",
+            "measure": "Length of hospital stay",
+            "time_frame": "until discharge (approximately 10 days after surgery)"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT05966961",
+      "facility": "Ospedale di Lavagna ASL 4",
+      "city": "Lavagna",
+      "country": "Italy",
+      "site_status": "RECRUITING",
+      "contact_name": "Irene Leale, Dr.",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "ospedale di lavagna asl 4|lavagna|Italy",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT05966961"
+      ],
+      "rank": 5
+    },
+    {
+      "nct_id": "NCT05966961",
+      "title": "Novosyn® CHD vs Polyglactin 910 Suture to Close Wounds After Emergency or Elective Laparotomy or Laparoscopic Surgery",
+      "status": "RECRUITING",
+      "first_posted": "2023-08-01",
+      "updated": "2026-11-18",
+      "sponsor": "Aesculap AG",
+      "completion": "2028-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.primaryOutcomes[0]",
+            "measure": "Frequency of surgical site infection (superficial (A1) and deep (A2)",
+            "time_frame": "until 30 days + 5 days after surgery."
+          },
+          {
+            "field": "outcomesModule.secondaryOutcomes[4]",
+            "measure": "Incidence of SSI (superficial (A1), deep (A2) and organ space (A3)) stratified by wound class",
+            "time_frame": "until 30 days + 5 days after surgery"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[1]",
+            "measure": "Length of hospital stay",
+            "time_frame": "until discharge (approximately 10 days after surgery)"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT05966961",
+      "facility": "Pineta Grande Hospital",
+      "city": "Castel Volturno",
+      "country": "Italy",
+      "site_status": "RECRUITING",
+      "contact_name": "Francesco Stanzione, Dr.",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "pineta grande hospital|castel volturno|Italy",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT05966961"
+      ],
+      "rank": 6
+    },
+    {
+      "nct_id": "NCT05966961",
+      "title": "Novosyn® CHD vs Polyglactin 910 Suture to Close Wounds After Emergency or Elective Laparotomy or Laparoscopic Surgery",
+      "status": "RECRUITING",
+      "first_posted": "2023-08-01",
+      "updated": "2026-11-18",
+      "sponsor": "Aesculap AG",
+      "completion": "2028-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.primaryOutcomes[0]",
+            "measure": "Frequency of surgical site infection (superficial (A1) and deep (A2)",
+            "time_frame": "until 30 days + 5 days after surgery."
+          },
+          {
+            "field": "outcomesModule.secondaryOutcomes[4]",
+            "measure": "Incidence of SSI (superficial (A1), deep (A2) and organ space (A3)) stratified by wound class",
+            "time_frame": "until 30 days + 5 days after surgery"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[1]",
+            "measure": "Length of hospital stay",
+            "time_frame": "until discharge (approximately 10 days after surgery)"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT05966961",
+      "facility": "Policlinico di Bari",
+      "city": "Bari",
+      "country": "Italy",
+      "site_status": "RECRUITING",
+      "contact_name": "Silvia Malerba, Dr.",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "policlinico di bari|bari|Italy",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT05966961"
+      ],
+      "rank": 7
+    },
+    {
+      "nct_id": "NCT05966961",
+      "title": "Novosyn® CHD vs Polyglactin 910 Suture to Close Wounds After Emergency or Elective Laparotomy or Laparoscopic Surgery",
+      "status": "RECRUITING",
+      "first_posted": "2023-08-01",
+      "updated": "2026-11-18",
+      "sponsor": "Aesculap AG",
+      "completion": "2028-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.primaryOutcomes[0]",
+            "measure": "Frequency of surgical site infection (superficial (A1) and deep (A2)",
+            "time_frame": "until 30 days + 5 days after surgery."
+          },
+          {
+            "field": "outcomesModule.secondaryOutcomes[4]",
+            "measure": "Incidence of SSI (superficial (A1), deep (A2) and organ space (A3)) stratified by wound class",
+            "time_frame": "until 30 days + 5 days after surgery"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[1]",
+            "measure": "Length of hospital stay",
+            "time_frame": "until discharge (approximately 10 days after surgery)"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT05966961",
+      "facility": "Hospital Clínico San Carlos",
+      "city": "Madrid",
+      "country": "Spain",
+      "site_status": "RECRUITING",
+      "contact_name": "Antonio José Torres Garcia, Dr.",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "hospital clinico san carlos|madrid|Spain",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT05966961"
+      ],
+      "rank": 8
+    },
+    {
+      "nct_id": "NCT05966961",
+      "title": "Novosyn® CHD vs Polyglactin 910 Suture to Close Wounds After Emergency or Elective Laparotomy or Laparoscopic Surgery",
+      "status": "RECRUITING",
+      "first_posted": "2023-08-01",
+      "updated": "2026-11-18",
+      "sponsor": "Aesculap AG",
+      "completion": "2028-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.primaryOutcomes[0]",
+            "measure": "Frequency of surgical site infection (superficial (A1) and deep (A2)",
+            "time_frame": "until 30 days + 5 days after surgery."
+          },
+          {
+            "field": "outcomesModule.secondaryOutcomes[4]",
+            "measure": "Incidence of SSI (superficial (A1), deep (A2) and organ space (A3)) stratified by wound class",
+            "time_frame": "until 30 days + 5 days after surgery"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[1]",
+            "measure": "Length of hospital stay",
+            "time_frame": "until discharge (approximately 10 days after surgery)"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT05966961",
+      "facility": "Hospital Universitario de Canarias",
+      "city": "Santa Cruz de Tenerife",
+      "country": "Spain",
+      "site_status": "RECRUITING",
+      "contact_name": "Javier River Castellano, Dr.",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "hospital universitario de canarias|santa cruz de tenerife|Spain",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT05966961"
+      ],
+      "rank": 9
+    },
+    {
+      "nct_id": "NCT05966961",
+      "title": "Novosyn® CHD vs Polyglactin 910 Suture to Close Wounds After Emergency or Elective Laparotomy or Laparoscopic Surgery",
+      "status": "RECRUITING",
+      "first_posted": "2023-08-01",
+      "updated": "2026-11-18",
+      "sponsor": "Aesculap AG",
+      "completion": "2028-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.primaryOutcomes[0]",
+            "measure": "Frequency of surgical site infection (superficial (A1) and deep (A2)",
+            "time_frame": "until 30 days + 5 days after surgery."
+          },
+          {
+            "field": "outcomesModule.secondaryOutcomes[4]",
+            "measure": "Incidence of SSI (superficial (A1), deep (A2) and organ space (A3)) stratified by wound class",
+            "time_frame": "until 30 days + 5 days after surgery"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[1]",
+            "measure": "Length of hospital stay",
+            "time_frame": "until discharge (approximately 10 days after surgery)"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT05966961",
+      "facility": "Hospital Universitario Virgen del Rocío",
+      "city": "Seville",
+      "country": "Spain",
+      "site_status": "RECRUITING",
+      "contact_name": "Javier Pardillo Ruiz, Dr.",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "hospital universitario virgen del rocio|seville|Spain",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT05966961"
+      ],
+      "rank": 10
+    },
+    {
+      "nct_id": "NCT07881133",
+      "title": "Perioperative Biomarkers in Colorectal and Gastric Cancer Surgery",
+      "status": "RECRUITING",
+      "first_posted": "2026-10-19",
+      "updated": "2026-10-19",
+      "sponsor": "Bucharest Emergency Hospital",
+      "completion": "2029-01",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[0]",
+            "measure": "Incidence of Postoperative Infections",
+            "time_frame": "Up to 30 days after surgery"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Length of Hospital Stay",
+            "time_frame": "From the date of surgery until hospital discharge, assessed up to 30 days"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT07881133",
+      "facility": "Emergency Clinical Hospital Bucharest",
+      "city": "Bucharest",
+      "country": "Romania",
+      "site_status": "RECRUITING",
+      "contact_name": "Mihaela Buiuc, MD, Principal Investigator",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "emergency clinical hospital bucharest|bucharest|Romania",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT07881133"
+      ],
+      "rank": 11
+    },
+    {
+      "nct_id": "NCT07275307",
+      "title": "Impact of Prontosan Wound Gel X on Surgical Site Infections in Cardiac Surgery",
+      "status": "RECRUITING",
+      "first_posted": "2025-12-10",
+      "updated": "2026-07-07",
+      "sponsor": "IRCCS Policlinico S. Donato",
+      "completion": "2027-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.primaryOutcomes[0]",
+            "measure": "Occurrence of Superficial Surgical Site Infection (SSI)",
+            "time_frame": "From the day of surgery until hospital discharge, assessed for up to 30 days."
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[0]",
+            "measure": "Length of Hospital Stay",
+            "time_frame": "From the date of surgery to the date of hospital discharge, assessed for up to 30 days."
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT07275307",
+      "facility": "IRCCS Policlinico San Donato",
+      "city": "San Donato Milanese",
+      "country": "Italy",
+      "site_status": "RECRUITING",
+      "contact_name": "Mattia Ricotti",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "irccs policlinico san donato|san donato milanese|Italy",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT07275307"
+      ],
+      "rank": 12
+    },
+    {
+      "nct_id": "NCT07003906",
+      "title": "Treating Emergency Laparotomy Incisions With Negative Pressure Wound Therapy",
+      "status": "RECRUITING",
+      "first_posted": "2025-06-04",
+      "updated": "2026-07-07",
+      "sponsor": "Uppsala University",
+      "completion": "2035-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[0]",
+            "measure": "Surgical site infections",
+            "time_frame": "14 and 30 days"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Length of stay",
+            "time_frame": "30 days"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT07003906",
+      "facility": "Linköping University Hospital",
+      "city": "Linköping",
+      "country": "Sweden",
+      "site_status": "RECRUITING",
+      "contact_name": "Marcus Permert Fraser, MD",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "linkoping university hospital|linkoping|Sweden",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT07003906"
+      ],
+      "rank": 13
+    },
+    {
+      "nct_id": "NCT07003906",
+      "title": "Treating Emergency Laparotomy Incisions With Negative Pressure Wound Therapy",
+      "status": "RECRUITING",
+      "first_posted": "2025-06-04",
+      "updated": "2026-07-07",
+      "sponsor": "Uppsala University",
+      "completion": "2035-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[0]",
+            "measure": "Surgical site infections",
+            "time_frame": "14 and 30 days"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Length of stay",
+            "time_frame": "30 days"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT07003906",
+      "facility": "Mora Hospital",
+      "city": "Mora",
+      "country": "Sweden",
+      "site_status": "RECRUITING",
+      "contact_name": "Johanna Österberg, MD PhD",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "mora hospital|mora|Sweden",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT07003906"
+      ],
+      "rank": 14
+    },
+    {
+      "nct_id": "NCT07003906",
+      "title": "Treating Emergency Laparotomy Incisions With Negative Pressure Wound Therapy",
+      "status": "RECRUITING",
+      "first_posted": "2025-06-04",
+      "updated": "2026-07-07",
+      "sponsor": "Uppsala University",
+      "completion": "2035-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[0]",
+            "measure": "Surgical site infections",
+            "time_frame": "14 and 30 days"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Length of stay",
+            "time_frame": "30 days"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT07003906",
+      "facility": "Uppsala University Hospital",
+      "city": "Uppsala",
+      "country": "Sweden",
+      "site_status": "RECRUITING",
+      "contact_name": "Erik Osterman, MD PhD",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "uppsala university hospital|uppsala|Sweden",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT07003906"
+      ],
+      "rank": 15
+    },
+    {
+      "nct_id": "NCT07003906",
+      "title": "Treating Emergency Laparotomy Incisions With Negative Pressure Wound Therapy",
+      "status": "RECRUITING",
+      "first_posted": "2025-06-04",
+      "updated": "2026-07-07",
+      "sponsor": "Uppsala University",
+      "completion": "2035-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[0]",
+            "measure": "Surgical site infections",
+            "time_frame": "14 and 30 days"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Length of stay",
+            "time_frame": "30 days"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT07003906",
+      "facility": "Västmanlands Hospital Västerås",
+      "city": "Västerås",
+      "country": "Sweden",
+      "site_status": "RECRUITING",
+      "contact_name": "Maziar Nikberg, MD, PhD",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "vastmanlands hospital vasteras|vasteras|Sweden",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT07003906"
+      ],
+      "rank": 16
+    },
+    {
+      "nct_id": "NCT07003906",
+      "title": "Treating Emergency Laparotomy Incisions With Negative Pressure Wound Therapy",
+      "status": "RECRUITING",
+      "first_posted": "2025-06-04",
+      "updated": "2026-07-07",
+      "sponsor": "Uppsala University",
+      "completion": "2035-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[0]",
+            "measure": "Surgical site infections",
+            "time_frame": "14 and 30 days"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Length of stay",
+            "time_frame": "30 days"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT07003906",
+      "facility": "Vrinnevi Hospital",
+      "city": "Norrköping",
+      "country": "Sweden",
+      "site_status": "RECRUITING",
+      "contact_name": "Måns Muhrbeck, MD PhD",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "vrinnevi hospital|norrkoping|Sweden",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT07003906"
+      ],
+      "rank": 17
+    },
+    {
+      "nct_id": "NCT07132970",
+      "title": "Leakage Rate of Ileo-COlic Sutured Anastomosis After Right Hemicolectomy",
+      "status": "RECRUITING",
+      "first_posted": "2025-08-20",
+      "updated": "2026-06-09",
+      "sponsor": "Aesculap AG",
+      "completion": "2028-03",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Surgical Site infection rate",
+            "time_frame": "30 days and 12 months after surgery"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[3]",
+            "measure": "Length of hospital stay",
+            "time_frame": "day of discharge after surgery"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT07132970",
+      "facility": "AGAPLESION ELISABETHENSTIFT, Klinik für Allgemein- und Viszeralchirurgie",
+      "city": "Darmstadt",
+      "country": "Germany",
+      "site_status": "RECRUITING",
+      "contact_name": "Guido Woeste, Prof. Dr.",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "agaplesion elisabethenstift klinik fur allgemein und viszeralchirurgie|darmstadt|Germany",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT07132970"
+      ],
+      "rank": 18
+    },
+    {
+      "nct_id": "NCT07132970",
+      "title": "Leakage Rate of Ileo-COlic Sutured Anastomosis After Right Hemicolectomy",
+      "status": "RECRUITING",
+      "first_posted": "2025-08-20",
+      "updated": "2026-06-09",
+      "sponsor": "Aesculap AG",
+      "completion": "2028-03",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Surgical Site infection rate",
+            "time_frame": "30 days and 12 months after surgery"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[3]",
+            "measure": "Length of hospital stay",
+            "time_frame": "day of discharge after surgery"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT07132970",
+      "facility": "Alb-Fils-Klinikum Göppingen, Dept. General Surgery",
+      "city": "Göppingen",
+      "country": "Germany",
+      "site_status": "RECRUITING",
+      "contact_name": "Stefan Riedl, Prof.Dr.med",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "alb fils klinikum goppingen dept general surgery|goppingen|Germany",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT07132970"
+      ],
+      "rank": 19
+    },
+    {
+      "nct_id": "NCT07132970",
+      "title": "Leakage Rate of Ileo-COlic Sutured Anastomosis After Right Hemicolectomy",
+      "status": "RECRUITING",
+      "first_posted": "2025-08-20",
+      "updated": "2026-06-09",
+      "sponsor": "Aesculap AG",
+      "completion": "2028-03",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Surgical Site infection rate",
+            "time_frame": "30 days and 12 months after surgery"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[3]",
+            "measure": "Length of hospital stay",
+            "time_frame": "day of discharge after surgery"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT07132970",
+      "facility": "Diakonie-Klinikum Landkreis Schwäbisch Hall, Dept. General Surgery",
+      "city": "Schwäbisch Hall",
+      "country": "Germany",
+      "site_status": "RECRUITING",
+      "contact_name": "Markus Golling, Prof. Dr.",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "diakonie klinikum landkreis schwabisch hall dept general surgery|schwabisch hall|Germany",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT07132970"
+      ],
+      "rank": 20
+    },
+    {
+      "nct_id": "NCT07132970",
+      "title": "Leakage Rate of Ileo-COlic Sutured Anastomosis After Right Hemicolectomy",
+      "status": "RECRUITING",
+      "first_posted": "2025-08-20",
+      "updated": "2026-06-09",
+      "sponsor": "Aesculap AG",
+      "completion": "2028-03",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Surgical Site infection rate",
+            "time_frame": "30 days and 12 months after surgery"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[3]",
+            "measure": "Length of hospital stay",
+            "time_frame": "day of discharge after surgery"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT07132970",
+      "facility": "Städtisches Klinikum Lüneburg, Dept. General Surgery",
+      "city": "Lüneburg",
+      "country": "Germany",
+      "site_status": "RECRUITING",
+      "contact_name": "Tobias Rose, Dr.",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "stadtisches klinikum luneburg dept general surgery|luneburg|Germany",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT07132970"
+      ],
+      "rank": 21
+    },
+    {
+      "nct_id": "NCT06011187",
+      "title": "Assisted Fluid Management (AFM) System and Postoperative Outcome After High-risk Abdominal Surgery",
+      "status": "COMPLETED",
+      "first_posted": "2023-08-25",
+      "updated": "2026-05-29",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "completion": "2026-03-11",
+      "completion_type": "ACTUAL",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Incidence of a composite of postoperative infection rate within 30-day of surgery.",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[6]",
+            "measure": "Incidence of unplanned hospital re-admission within 30 days after surgery",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[5]",
+            "measure": "Length of stay in the hospital",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT06011187",
+      "facility": "UZ Brussels",
+      "city": "Brussels",
+      "country": "Belgium",
+      "site_status": "NOT_REPORTED",
+      "contact_name": "ALEXANDRE JOOSTEN, MD PhD",
+      "contact_scope": "Study official; contact details in registry",
+      "site_recruiting": 0,
+      "score": 2,
+      "site_key": "uz brussels|brussels|Belgium",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT06011187"
+      ],
+      "rank": 22
+    },
+    {
+      "nct_id": "NCT06011187",
+      "title": "Assisted Fluid Management (AFM) System and Postoperative Outcome After High-risk Abdominal Surgery",
+      "status": "COMPLETED",
+      "first_posted": "2023-08-25",
+      "updated": "2026-05-29",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "completion": "2026-03-11",
+      "completion_type": "ACTUAL",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Incidence of a composite of postoperative infection rate within 30-day of surgery.",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[6]",
+            "measure": "Incidence of unplanned hospital re-admission within 30 days after surgery",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[5]",
+            "measure": "Length of stay in the hospital",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT06011187",
+      "facility": "BEAUJON",
+      "city": "Paris",
+      "country": "France",
+      "site_status": "NOT_REPORTED",
+      "contact_name": "ALEXANDRE JOOSTEN, MD PhD",
+      "contact_scope": "Study official; contact details in registry",
+      "site_recruiting": 0,
+      "score": 2,
+      "site_key": "beaujon|paris|France",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT06011187"
+      ],
+      "rank": 23
+    },
+    {
+      "nct_id": "NCT06011187",
+      "title": "Assisted Fluid Management (AFM) System and Postoperative Outcome After High-risk Abdominal Surgery",
+      "status": "COMPLETED",
+      "first_posted": "2023-08-25",
+      "updated": "2026-05-29",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "completion": "2026-03-11",
+      "completion_type": "ACTUAL",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Incidence of a composite of postoperative infection rate within 30-day of surgery.",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[6]",
+            "measure": "Incidence of unplanned hospital re-admission within 30 days after surgery",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[5]",
+            "measure": "Length of stay in the hospital",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT06011187",
+      "facility": "BICETRE",
+      "city": "Le Kremlin-Bicêtre",
+      "country": "France",
+      "site_status": "NOT_REPORTED",
+      "contact_name": "ALEXANDRE JOOSTEN, MD PhD",
+      "contact_scope": "Study official; contact details in registry",
+      "site_recruiting": 0,
+      "score": 2,
+      "site_key": "bicetre|le kremlin bicetre|France",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT06011187"
+      ],
+      "rank": 24
+    },
+    {
+      "nct_id": "NCT06011187",
+      "title": "Assisted Fluid Management (AFM) System and Postoperative Outcome After High-risk Abdominal Surgery",
+      "status": "COMPLETED",
+      "first_posted": "2023-08-25",
+      "updated": "2026-05-29",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "completion": "2026-03-11",
+      "completion_type": "ACTUAL",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Incidence of a composite of postoperative infection rate within 30-day of surgery.",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[6]",
+            "measure": "Incidence of unplanned hospital re-admission within 30 days after surgery",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[5]",
+            "measure": "Length of stay in the hospital",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT06011187",
+      "facility": "Centre chirurgical Marie Lannelongue",
+      "city": "Le Plessis-Robinson",
+      "country": "France",
+      "site_status": "NOT_REPORTED",
+      "contact_name": "ALEXANDRE JOOSTEN, MD PhD",
+      "contact_scope": "Study official; contact details in registry",
+      "site_recruiting": 0,
+      "score": 2,
+      "site_key": "centre chirurgical marie lannelongue|le plessis robinson|France",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT06011187"
+      ],
+      "rank": 25
+    },
+    {
+      "nct_id": "NCT06011187",
+      "title": "Assisted Fluid Management (AFM) System and Postoperative Outcome After High-risk Abdominal Surgery",
+      "status": "COMPLETED",
+      "first_posted": "2023-08-25",
+      "updated": "2026-05-29",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "completion": "2026-03-11",
+      "completion_type": "ACTUAL",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Incidence of a composite of postoperative infection rate within 30-day of surgery.",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[6]",
+            "measure": "Incidence of unplanned hospital re-admission within 30 days after surgery",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[5]",
+            "measure": "Length of stay in the hospital",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT06011187",
+      "facility": "Centre hospitalier universitaire de NANCY",
+      "city": "Nancy",
+      "country": "France",
+      "site_status": "NOT_REPORTED",
+      "contact_name": "ALEXANDRE JOOSTEN, MD PhD",
+      "contact_scope": "Study official; contact details in registry",
+      "site_recruiting": 0,
+      "score": 2,
+      "site_key": "centre hospitalier universitaire de nancy|nancy|France",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT06011187"
+      ],
+      "rank": 26
+    },
+    {
+      "nct_id": "NCT06011187",
+      "title": "Assisted Fluid Management (AFM) System and Postoperative Outcome After High-risk Abdominal Surgery",
+      "status": "COMPLETED",
+      "first_posted": "2023-08-25",
+      "updated": "2026-05-29",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "completion": "2026-03-11",
+      "completion_type": "ACTUAL",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Incidence of a composite of postoperative infection rate within 30-day of surgery.",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[6]",
+            "measure": "Incidence of unplanned hospital re-admission within 30 days after surgery",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[5]",
+            "measure": "Length of stay in the hospital",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT06011187",
+      "facility": "Chu Dijon",
+      "city": "Dijon",
+      "country": "France",
+      "site_status": "NOT_REPORTED",
+      "contact_name": "ALEXANDRE JOOSTEN, MD PhD",
+      "contact_scope": "Study official; contact details in registry",
+      "site_recruiting": 0,
+      "score": 2,
+      "site_key": "chu dijon|dijon|France",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT06011187"
+      ],
+      "rank": 27
+    },
+    {
+      "nct_id": "NCT06011187",
+      "title": "Assisted Fluid Management (AFM) System and Postoperative Outcome After High-risk Abdominal Surgery",
+      "status": "COMPLETED",
+      "first_posted": "2023-08-25",
+      "updated": "2026-05-29",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "completion": "2026-03-11",
+      "completion_type": "ACTUAL",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Incidence of a composite of postoperative infection rate within 30-day of surgery.",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[6]",
+            "measure": "Incidence of unplanned hospital re-admission within 30 days after surgery",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[5]",
+            "measure": "Length of stay in the hospital",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT06011187",
+      "facility": "Chu Grenoble Alpes",
+      "city": "Grenoble",
+      "country": "France",
+      "site_status": "NOT_REPORTED",
+      "contact_name": "ALEXANDRE JOOSTEN, MD PhD",
+      "contact_scope": "Study official; contact details in registry",
+      "site_recruiting": 0,
+      "score": 2,
+      "site_key": "chu grenoble alpes|grenoble|France",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT06011187"
+      ],
+      "rank": 28
+    },
+    {
+      "nct_id": "NCT06011187",
+      "title": "Assisted Fluid Management (AFM) System and Postoperative Outcome After High-risk Abdominal Surgery",
+      "status": "COMPLETED",
+      "first_posted": "2023-08-25",
+      "updated": "2026-05-29",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "completion": "2026-03-11",
+      "completion_type": "ACTUAL",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Incidence of a composite of postoperative infection rate within 30-day of surgery.",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[6]",
+            "measure": "Incidence of unplanned hospital re-admission within 30 days after surgery",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[5]",
+            "measure": "Length of stay in the hospital",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT06011187",
+      "facility": "Chu Lille",
+      "city": "Lille",
+      "country": "France",
+      "site_status": "NOT_REPORTED",
+      "contact_name": "ALEXANDRE JOOSTEN, MD PhD",
+      "contact_scope": "Study official; contact details in registry",
+      "site_recruiting": 0,
+      "score": 2,
+      "site_key": "chu lille|lille|France",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT06011187"
+      ],
+      "rank": 29
+    },
+    {
+      "nct_id": "NCT06011187",
+      "title": "Assisted Fluid Management (AFM) System and Postoperative Outcome After High-risk Abdominal Surgery",
+      "status": "COMPLETED",
+      "first_posted": "2023-08-25",
+      "updated": "2026-05-29",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "completion": "2026-03-11",
+      "completion_type": "ACTUAL",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Incidence of a composite of postoperative infection rate within 30-day of surgery.",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[6]",
+            "measure": "Incidence of unplanned hospital re-admission within 30 days after surgery",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[5]",
+            "measure": "Length of stay in the hospital",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT06011187",
+      "facility": "Chu Toulouse",
+      "city": "Toulouse",
+      "country": "France",
+      "site_status": "NOT_REPORTED",
+      "contact_name": "ALEXANDRE JOOSTEN, MD PhD",
+      "contact_scope": "Study official; contact details in registry",
+      "site_recruiting": 0,
+      "score": 2,
+      "site_key": "chu toulouse|toulouse|France",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT06011187"
+      ],
+      "rank": 30
+    },
+    {
+      "nct_id": "NCT06011187",
+      "title": "Assisted Fluid Management (AFM) System and Postoperative Outcome After High-risk Abdominal Surgery",
+      "status": "COMPLETED",
+      "first_posted": "2023-08-25",
+      "updated": "2026-05-29",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "completion": "2026-03-11",
+      "completion_type": "ACTUAL",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Incidence of a composite of postoperative infection rate within 30-day of surgery.",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[6]",
+            "measure": "Incidence of unplanned hospital re-admission within 30 days after surgery",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[5]",
+            "measure": "Length of stay in the hospital",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT06011187",
+      "facility": "HEGP",
+      "city": "Paris",
+      "country": "France",
+      "site_status": "NOT_REPORTED",
+      "contact_name": "ALEXANDRE JOOSTEN, MD PhD",
+      "contact_scope": "Study official; contact details in registry",
+      "site_recruiting": 0,
+      "score": 2,
+      "site_key": "hegp|paris|France",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT06011187"
+      ],
+      "rank": 31
+    },
+    {
+      "nct_id": "NCT06011187",
+      "title": "Assisted Fluid Management (AFM) System and Postoperative Outcome After High-risk Abdominal Surgery",
+      "status": "COMPLETED",
+      "first_posted": "2023-08-25",
+      "updated": "2026-05-29",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "completion": "2026-03-11",
+      "completion_type": "ACTUAL",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Incidence of a composite of postoperative infection rate within 30-day of surgery.",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[6]",
+            "measure": "Incidence of unplanned hospital re-admission within 30 days after surgery",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[5]",
+            "measure": "Length of stay in the hospital",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT06011187",
+      "facility": "Insititut Mutualiste Montsouris",
+      "city": "Paris",
+      "country": "France",
+      "site_status": "NOT_REPORTED",
+      "contact_name": "ALEXANDRE JOOSTEN, MD PhD",
+      "contact_scope": "Study official; contact details in registry",
+      "site_recruiting": 0,
+      "score": 2,
+      "site_key": "insititut mutualiste montsouris|paris|France",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT06011187"
+      ],
+      "rank": 32
+    },
+    {
+      "nct_id": "NCT06011187",
+      "title": "Assisted Fluid Management (AFM) System and Postoperative Outcome After High-risk Abdominal Surgery",
+      "status": "COMPLETED",
+      "first_posted": "2023-08-25",
+      "updated": "2026-05-29",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "completion": "2026-03-11",
+      "completion_type": "ACTUAL",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Incidence of a composite of postoperative infection rate within 30-day of surgery.",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[6]",
+            "measure": "Incidence of unplanned hospital re-admission within 30 days after surgery",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[5]",
+            "measure": "Length of stay in the hospital",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT06011187",
+      "facility": "La Pitie Salpetriere",
+      "city": "Paris",
+      "country": "France",
+      "site_status": "NOT_REPORTED",
+      "contact_name": "ALEXANDRE JOOSTEN, MD PhD",
+      "contact_scope": "Study official; contact details in registry",
+      "site_recruiting": 0,
+      "score": 2,
+      "site_key": "la pitie salpetriere|paris|France",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT06011187"
+      ],
+      "rank": 33
+    },
+    {
+      "nct_id": "NCT06011187",
+      "title": "Assisted Fluid Management (AFM) System and Postoperative Outcome After High-risk Abdominal Surgery",
+      "status": "COMPLETED",
+      "first_posted": "2023-08-25",
+      "updated": "2026-05-29",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "completion": "2026-03-11",
+      "completion_type": "ACTUAL",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Incidence of a composite of postoperative infection rate within 30-day of surgery.",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[6]",
+            "measure": "Incidence of unplanned hospital re-admission within 30 days after surgery",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[5]",
+            "measure": "Length of stay in the hospital",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT06011187",
+      "facility": "University Medical Center Hamburg-Eppendorf",
+      "city": "Hamburg",
+      "country": "Germany",
+      "site_status": "NOT_REPORTED",
+      "contact_name": "ALEXANDRE JOOSTEN, MD PhD",
+      "contact_scope": "Study official; contact details in registry",
+      "site_recruiting": 0,
+      "score": 2,
+      "site_key": "university medical center hamburg eppendorf|hamburg|Germany",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT06011187"
+      ],
+      "rank": 34
+    },
+    {
+      "nct_id": "NCT07003906",
+      "title": "Treating Emergency Laparotomy Incisions With Negative Pressure Wound Therapy",
+      "status": "RECRUITING",
+      "first_posted": "2025-06-04",
+      "updated": "2026-07-07",
+      "sponsor": "Uppsala University",
+      "completion": "2035-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[0]",
+            "measure": "Surgical site infections",
+            "time_frame": "14 and 30 days"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Length of stay",
+            "time_frame": "30 days"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT07003906",
+      "facility": "Mälar Hospital",
+      "city": "Eskilstuna",
+      "country": "Sweden",
+      "site_status": "NOT_YET_RECRUITING",
+      "contact_name": "Carl-Johan Drott, MD PhD",
+      "contact_scope": "Site contact",
+      "site_recruiting": 0,
+      "score": 2,
+      "site_key": "malar hospital|eskilstuna|Sweden",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT07003906"
+      ],
+      "rank": 35
+    },
+    {
+      "nct_id": "NCT07549880",
+      "title": "The Spotlight Study: Early Identification of Post-Surgical Infections Using Bedside Ultrasound.",
+      "status": "RECRUITING",
+      "first_posted": "2026-04-24",
+      "updated": "2026-04-24",
+      "sponsor": "Slagelse Hospital",
+      "completion": "2027-08-30",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.primaryOutcomes[0]",
+            "measure": "Incidence of surgical site infection (SSI) within 30 days stratified by presence of POCUS-detected subcutaneous fluid",
+            "time_frame": "30 days post-operative"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[3]",
+            "measure": "Rate of 30-day readmissions related to surgical site infection",
+            "time_frame": "Baseline to 30 days post-operative"
+          }
+        ],
+        "length_of_stay": [],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT07549880",
+      "facility": "Copenhagen University Hospital - Herlev & Gentofte",
+      "city": "Herlev",
+      "country": "Denmark",
+      "site_status": "RECRUITING",
+      "contact_name": "Talha Malik, MD",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 2,
+      "site_key": "copenhagen university hospital herlev gentofte|herlev|Denmark",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT07549880"
+      ],
+      "rank": 36
+    },
+    {
+      "nct_id": "NCT07549880",
+      "title": "The Spotlight Study: Early Identification of Post-Surgical Infections Using Bedside Ultrasound.",
+      "status": "RECRUITING",
+      "first_posted": "2026-04-24",
+      "updated": "2026-04-24",
+      "sponsor": "Slagelse Hospital",
+      "completion": "2027-08-30",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.primaryOutcomes[0]",
+            "measure": "Incidence of surgical site infection (SSI) within 30 days stratified by presence of POCUS-detected subcutaneous fluid",
+            "time_frame": "30 days post-operative"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[3]",
+            "measure": "Rate of 30-day readmissions related to surgical site infection",
+            "time_frame": "Baseline to 30 days post-operative"
+          }
+        ],
+        "length_of_stay": [],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT07549880",
+      "facility": "Slagelse Hospital",
+      "city": "Slagelse",
+      "country": "Denmark",
+      "site_status": "RECRUITING",
+      "contact_name": "Talha Malik, MD",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 2,
+      "site_key": "slagelse hospital|slagelse|Denmark",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT07549880"
+      ],
+      "rank": 37
+    },
+    {
+      "nct_id": "NCT07549880",
+      "title": "The Spotlight Study: Early Identification of Post-Surgical Infections Using Bedside Ultrasound.",
+      "status": "RECRUITING",
+      "first_posted": "2026-04-24",
+      "updated": "2026-04-24",
+      "sponsor": "Slagelse Hospital",
+      "completion": "2027-08-30",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.primaryOutcomes[0]",
+            "measure": "Incidence of surgical site infection (SSI) within 30 days stratified by presence of POCUS-detected subcutaneous fluid",
+            "time_frame": "30 days post-operative"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[3]",
+            "measure": "Rate of 30-day readmissions related to surgical site infection",
+            "time_frame": "Baseline to 30 days post-operative"
+          }
+        ],
+        "length_of_stay": [],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT07549880",
+      "facility": "Zealand University Hospital - Køge",
+      "city": "Køge",
+      "country": "Denmark",
+      "site_status": "RECRUITING",
+      "contact_name": "Christian P Nolsøe, MD, Ph.D",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 2,
+      "site_key": "zealand university hospital k ge|k ge|Denmark",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT07549880"
+      ],
+      "rank": 38
+    },
+    {
+      "nct_id": "NCT06569862",
+      "title": "Comparison of the Risk of Surgical Site Infections Between Dressings Stopped at Postoperative Day 1 vs Dressings Stopped at Postoperative Day 6+/-1 After Elective Abdominal Surgery",
+      "status": "RECRUITING",
+      "first_posted": "2024-08-26",
+      "updated": "2026-01-15",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "completion": "2027-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.primaryOutcomes[0]",
+            "measure": "Proportion of superficial surgical site infections (SSI)",
+            "time_frame": "Day 30 post-surgery"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[4]",
+            "measure": "Total length of hospital stay",
+            "time_frame": "30 days post-surgery"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT06569862",
+      "facility": "Hôpital de la Pitié-Salpêtriere - APHP",
+      "city": "Paris",
+      "country": "France",
+      "site_status": "RECRUITING",
+      "contact_name": "Sébastien Gaujoux, Pr",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 2,
+      "site_key": "hopital de la pitie salpetriere aphp|paris|France",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT06569862"
+      ],
+      "rank": 39
+    }
+  ],
+  "rows": [
+    {
+      "nct_id": "NCT07823530",
+      "title": "Bioelectrical Response to Preoperative Hydration in Colorectal Surgery",
+      "status": "RECRUITING",
+      "first_posted": "2026-09-16",
+      "updated": "2026-11-25",
+      "sponsor": "University Hospital of Split",
+      "completion": "2033-09-30",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[4]",
+            "measure": "Surgical-Site Infection",
+            "time_frame": "Through postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[9]",
+            "measure": "Number of Participants With Hospital Readmission",
+            "time_frame": "Through postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[7]",
+            "measure": "Length of Hospital Stay",
+            "time_frame": "From colon or rectal resection through discharge from the hospitalization during which the resection was performed, up to 90 days after surgery"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT07823530",
+      "facility": "University Hospital of Split, Department of Surgery",
+      "city": "Split",
+      "country": "Croatia",
+      "site_status": "RECRUITING",
+      "contact_name": "Petra Nizeteo, MD",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 4,
+      "site_key": "university hospital of split department of surgery|split|Croatia",
+      "rank": 1
+    },
+    {
+      "nct_id": "NCT05964140",
+      "title": "The MANTRA Trial (MANdibular TRauma and Antibiotic Use)",
+      "status": "RECRUITING",
+      "first_posted": "2023-07-27",
+      "updated": "2026-01-22",
+      "sponsor": "East Lancashire Hospitals NHS Trust",
+      "completion": "2027-12-31",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.primaryOutcomes[0]",
+            "measure": "Surgical Site Infection",
+            "time_frame": "30 days"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[3]",
+            "measure": "Hospital readmission",
+            "time_frame": "30 days"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[1]",
+            "measure": "Length of hospital stay",
+            "time_frame": "14 days, 30 days, 180 days"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT05964140",
+      "facility": "East Lancashire Hospitals NHS Trust",
+      "city": "Blackburn",
+      "country": "United Kingdom",
+      "site_status": "RECRUITING",
+      "contact_name": "Panayiotis Kyzas",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "east lancashire hospitals nhs trust|blackburn|United Kingdom",
+      "rank": 2
+    },
+    {
+      "nct_id": "NCT05966961",
+      "title": "Novosyn® CHD vs Polyglactin 910 Suture to Close Wounds After Emergency or Elective Laparotomy or Laparoscopic Surgery",
+      "status": "RECRUITING",
+      "first_posted": "2023-08-01",
+      "updated": "2026-11-18",
+      "sponsor": "Aesculap AG",
+      "completion": "2028-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.primaryOutcomes[0]",
+            "measure": "Frequency of surgical site infection (superficial (A1) and deep (A2)",
+            "time_frame": "until 30 days + 5 days after surgery."
+          },
+          {
+            "field": "outcomesModule.secondaryOutcomes[4]",
+            "measure": "Incidence of SSI (superficial (A1), deep (A2) and organ space (A3)) stratified by wound class",
+            "time_frame": "until 30 days + 5 days after surgery"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[1]",
+            "measure": "Length of hospital stay",
+            "time_frame": "until discharge (approximately 10 days after surgery)"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT05966961",
+      "facility": "ASL TO5",
+      "city": "Chieri",
+      "country": "Italy",
+      "site_status": "RECRUITING",
+      "contact_name": "Caneparo, Dr.",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "asl to5|chieri|Italy",
+      "rank": 3
+    },
+    {
+      "nct_id": "NCT05966961",
+      "title": "Novosyn® CHD vs Polyglactin 910 Suture to Close Wounds After Emergency or Elective Laparotomy or Laparoscopic Surgery",
+      "status": "RECRUITING",
+      "first_posted": "2023-08-01",
+      "updated": "2026-11-18",
+      "sponsor": "Aesculap AG",
+      "completion": "2028-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.primaryOutcomes[0]",
+            "measure": "Frequency of surgical site infection (superficial (A1) and deep (A2)",
+            "time_frame": "until 30 days + 5 days after surgery."
+          },
+          {
+            "field": "outcomesModule.secondaryOutcomes[4]",
+            "measure": "Incidence of SSI (superficial (A1), deep (A2) and organ space (A3)) stratified by wound class",
+            "time_frame": "until 30 days + 5 days after surgery"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[1]",
+            "measure": "Length of hospital stay",
+            "time_frame": "until discharge (approximately 10 days after surgery)"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT05966961",
+      "facility": "Fondazione Ospedale Evangelico Betania",
+      "city": "Naples",
+      "country": "Italy",
+      "site_status": "RECRUITING",
+      "contact_name": "Sonja Chiappeta, Dr.",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "fondazione ospedale evangelico betania|naples|Italy",
+      "rank": 4
+    },
+    {
+      "nct_id": "NCT05966961",
+      "title": "Novosyn® CHD vs Polyglactin 910 Suture to Close Wounds After Emergency or Elective Laparotomy or Laparoscopic Surgery",
+      "status": "RECRUITING",
+      "first_posted": "2023-08-01",
+      "updated": "2026-11-18",
+      "sponsor": "Aesculap AG",
+      "completion": "2028-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.primaryOutcomes[0]",
+            "measure": "Frequency of surgical site infection (superficial (A1) and deep (A2)",
+            "time_frame": "until 30 days + 5 days after surgery."
+          },
+          {
+            "field": "outcomesModule.secondaryOutcomes[4]",
+            "measure": "Incidence of SSI (superficial (A1), deep (A2) and organ space (A3)) stratified by wound class",
+            "time_frame": "until 30 days + 5 days after surgery"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[1]",
+            "measure": "Length of hospital stay",
+            "time_frame": "until discharge (approximately 10 days after surgery)"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT05966961",
+      "facility": "Ospedale di Lavagna ASL 4",
+      "city": "Lavagna",
+      "country": "Italy",
+      "site_status": "RECRUITING",
+      "contact_name": "Irene Leale, Dr.",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "ospedale di lavagna asl 4|lavagna|Italy",
+      "rank": 5
+    },
+    {
+      "nct_id": "NCT05966961",
+      "title": "Novosyn® CHD vs Polyglactin 910 Suture to Close Wounds After Emergency or Elective Laparotomy or Laparoscopic Surgery",
+      "status": "RECRUITING",
+      "first_posted": "2023-08-01",
+      "updated": "2026-11-18",
+      "sponsor": "Aesculap AG",
+      "completion": "2028-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.primaryOutcomes[0]",
+            "measure": "Frequency of surgical site infection (superficial (A1) and deep (A2)",
+            "time_frame": "until 30 days + 5 days after surgery."
+          },
+          {
+            "field": "outcomesModule.secondaryOutcomes[4]",
+            "measure": "Incidence of SSI (superficial (A1), deep (A2) and organ space (A3)) stratified by wound class",
+            "time_frame": "until 30 days + 5 days after surgery"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[1]",
+            "measure": "Length of hospital stay",
+            "time_frame": "until discharge (approximately 10 days after surgery)"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT05966961",
+      "facility": "Pineta Grande Hospital",
+      "city": "Castel Volturno",
+      "country": "Italy",
+      "site_status": "RECRUITING",
+      "contact_name": "Francesco Stanzione, Dr.",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "pineta grande hospital|castel volturno|Italy",
+      "rank": 6
+    },
+    {
+      "nct_id": "NCT05966961",
+      "title": "Novosyn® CHD vs Polyglactin 910 Suture to Close Wounds After Emergency or Elective Laparotomy or Laparoscopic Surgery",
+      "status": "RECRUITING",
+      "first_posted": "2023-08-01",
+      "updated": "2026-11-18",
+      "sponsor": "Aesculap AG",
+      "completion": "2028-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.primaryOutcomes[0]",
+            "measure": "Frequency of surgical site infection (superficial (A1) and deep (A2)",
+            "time_frame": "until 30 days + 5 days after surgery."
+          },
+          {
+            "field": "outcomesModule.secondaryOutcomes[4]",
+            "measure": "Incidence of SSI (superficial (A1), deep (A2) and organ space (A3)) stratified by wound class",
+            "time_frame": "until 30 days + 5 days after surgery"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[1]",
+            "measure": "Length of hospital stay",
+            "time_frame": "until discharge (approximately 10 days after surgery)"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT05966961",
+      "facility": "Policlinico di Bari",
+      "city": "Bari",
+      "country": "Italy",
+      "site_status": "RECRUITING",
+      "contact_name": "Silvia Malerba, Dr.",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "policlinico di bari|bari|Italy",
+      "rank": 7
+    },
+    {
+      "nct_id": "NCT05966961",
+      "title": "Novosyn® CHD vs Polyglactin 910 Suture to Close Wounds After Emergency or Elective Laparotomy or Laparoscopic Surgery",
+      "status": "RECRUITING",
+      "first_posted": "2023-08-01",
+      "updated": "2026-11-18",
+      "sponsor": "Aesculap AG",
+      "completion": "2028-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.primaryOutcomes[0]",
+            "measure": "Frequency of surgical site infection (superficial (A1) and deep (A2)",
+            "time_frame": "until 30 days + 5 days after surgery."
+          },
+          {
+            "field": "outcomesModule.secondaryOutcomes[4]",
+            "measure": "Incidence of SSI (superficial (A1), deep (A2) and organ space (A3)) stratified by wound class",
+            "time_frame": "until 30 days + 5 days after surgery"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[1]",
+            "measure": "Length of hospital stay",
+            "time_frame": "until discharge (approximately 10 days after surgery)"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT05966961",
+      "facility": "Hospital Clínico San Carlos",
+      "city": "Madrid",
+      "country": "Spain",
+      "site_status": "RECRUITING",
+      "contact_name": "Antonio José Torres Garcia, Dr.",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "hospital clinico san carlos|madrid|Spain",
+      "rank": 8
+    },
+    {
+      "nct_id": "NCT05966961",
+      "title": "Novosyn® CHD vs Polyglactin 910 Suture to Close Wounds After Emergency or Elective Laparotomy or Laparoscopic Surgery",
+      "status": "RECRUITING",
+      "first_posted": "2023-08-01",
+      "updated": "2026-11-18",
+      "sponsor": "Aesculap AG",
+      "completion": "2028-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.primaryOutcomes[0]",
+            "measure": "Frequency of surgical site infection (superficial (A1) and deep (A2)",
+            "time_frame": "until 30 days + 5 days after surgery."
+          },
+          {
+            "field": "outcomesModule.secondaryOutcomes[4]",
+            "measure": "Incidence of SSI (superficial (A1), deep (A2) and organ space (A3)) stratified by wound class",
+            "time_frame": "until 30 days + 5 days after surgery"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[1]",
+            "measure": "Length of hospital stay",
+            "time_frame": "until discharge (approximately 10 days after surgery)"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT05966961",
+      "facility": "Hospital Universitario de Canarias",
+      "city": "Santa Cruz de Tenerife",
+      "country": "Spain",
+      "site_status": "RECRUITING",
+      "contact_name": "Javier River Castellano, Dr.",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "hospital universitario de canarias|santa cruz de tenerife|Spain",
+      "rank": 9
+    },
+    {
+      "nct_id": "NCT05966961",
+      "title": "Novosyn® CHD vs Polyglactin 910 Suture to Close Wounds After Emergency or Elective Laparotomy or Laparoscopic Surgery",
+      "status": "RECRUITING",
+      "first_posted": "2023-08-01",
+      "updated": "2026-11-18",
+      "sponsor": "Aesculap AG",
+      "completion": "2028-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.primaryOutcomes[0]",
+            "measure": "Frequency of surgical site infection (superficial (A1) and deep (A2)",
+            "time_frame": "until 30 days + 5 days after surgery."
+          },
+          {
+            "field": "outcomesModule.secondaryOutcomes[4]",
+            "measure": "Incidence of SSI (superficial (A1), deep (A2) and organ space (A3)) stratified by wound class",
+            "time_frame": "until 30 days + 5 days after surgery"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[1]",
+            "measure": "Length of hospital stay",
+            "time_frame": "until discharge (approximately 10 days after surgery)"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT05966961",
+      "facility": "Hospital Universitario Virgen del Rocío",
+      "city": "Seville",
+      "country": "Spain",
+      "site_status": "RECRUITING",
+      "contact_name": "Javier Pardillo Ruiz, Dr.",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "hospital universitario virgen del rocio|seville|Spain",
+      "rank": 10
+    },
+    {
+      "nct_id": "NCT07881133",
+      "title": "Perioperative Biomarkers in Colorectal and Gastric Cancer Surgery",
+      "status": "RECRUITING",
+      "first_posted": "2026-10-19",
+      "updated": "2026-10-19",
+      "sponsor": "Bucharest Emergency Hospital",
+      "completion": "2029-01",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[0]",
+            "measure": "Incidence of Postoperative Infections",
+            "time_frame": "Up to 30 days after surgery"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Length of Hospital Stay",
+            "time_frame": "From the date of surgery until hospital discharge, assessed up to 30 days"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT07881133",
+      "facility": "Emergency Clinical Hospital Bucharest",
+      "city": "Bucharest",
+      "country": "Romania",
+      "site_status": "RECRUITING",
+      "contact_name": "Mihaela Buiuc, MD, Principal Investigator",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "emergency clinical hospital bucharest|bucharest|Romania",
+      "rank": 11
+    },
+    {
+      "nct_id": "NCT07275307",
+      "title": "Impact of Prontosan Wound Gel X on Surgical Site Infections in Cardiac Surgery",
+      "status": "RECRUITING",
+      "first_posted": "2025-12-10",
+      "updated": "2026-07-07",
+      "sponsor": "IRCCS Policlinico S. Donato",
+      "completion": "2027-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.primaryOutcomes[0]",
+            "measure": "Occurrence of Superficial Surgical Site Infection (SSI)",
+            "time_frame": "From the day of surgery until hospital discharge, assessed for up to 30 days."
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[0]",
+            "measure": "Length of Hospital Stay",
+            "time_frame": "From the date of surgery to the date of hospital discharge, assessed for up to 30 days."
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT07275307",
+      "facility": "IRCCS Policlinico San Donato",
+      "city": "San Donato Milanese",
+      "country": "Italy",
+      "site_status": "RECRUITING",
+      "contact_name": "Mattia Ricotti",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "irccs policlinico san donato|san donato milanese|Italy",
+      "rank": 12
+    },
+    {
+      "nct_id": "NCT07003906",
+      "title": "Treating Emergency Laparotomy Incisions With Negative Pressure Wound Therapy",
+      "status": "RECRUITING",
+      "first_posted": "2025-06-04",
+      "updated": "2026-07-07",
+      "sponsor": "Uppsala University",
+      "completion": "2035-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[0]",
+            "measure": "Surgical site infections",
+            "time_frame": "14 and 30 days"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Length of stay",
+            "time_frame": "30 days"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT07003906",
+      "facility": "Linköping University Hospital",
+      "city": "Linköping",
+      "country": "Sweden",
+      "site_status": "RECRUITING",
+      "contact_name": "Marcus Permert Fraser, MD",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "linkoping university hospital|linkoping|Sweden",
+      "rank": 13
+    },
+    {
+      "nct_id": "NCT07003906",
+      "title": "Treating Emergency Laparotomy Incisions With Negative Pressure Wound Therapy",
+      "status": "RECRUITING",
+      "first_posted": "2025-06-04",
+      "updated": "2026-07-07",
+      "sponsor": "Uppsala University",
+      "completion": "2035-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[0]",
+            "measure": "Surgical site infections",
+            "time_frame": "14 and 30 days"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Length of stay",
+            "time_frame": "30 days"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT07003906",
+      "facility": "Mora Hospital",
+      "city": "Mora",
+      "country": "Sweden",
+      "site_status": "RECRUITING",
+      "contact_name": "Johanna Österberg, MD PhD",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "mora hospital|mora|Sweden",
+      "rank": 14
+    },
+    {
+      "nct_id": "NCT07003906",
+      "title": "Treating Emergency Laparotomy Incisions With Negative Pressure Wound Therapy",
+      "status": "RECRUITING",
+      "first_posted": "2025-06-04",
+      "updated": "2026-07-07",
+      "sponsor": "Uppsala University",
+      "completion": "2035-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[0]",
+            "measure": "Surgical site infections",
+            "time_frame": "14 and 30 days"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Length of stay",
+            "time_frame": "30 days"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT07003906",
+      "facility": "Uppsala University Hospital",
+      "city": "Uppsala",
+      "country": "Sweden",
+      "site_status": "RECRUITING",
+      "contact_name": "Erik Osterman, MD PhD",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "uppsala university hospital|uppsala|Sweden",
+      "rank": 15
+    },
+    {
+      "nct_id": "NCT07003906",
+      "title": "Treating Emergency Laparotomy Incisions With Negative Pressure Wound Therapy",
+      "status": "RECRUITING",
+      "first_posted": "2025-06-04",
+      "updated": "2026-07-07",
+      "sponsor": "Uppsala University",
+      "completion": "2035-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[0]",
+            "measure": "Surgical site infections",
+            "time_frame": "14 and 30 days"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Length of stay",
+            "time_frame": "30 days"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT07003906",
+      "facility": "Västmanlands Hospital Västerås",
+      "city": "Västerås",
+      "country": "Sweden",
+      "site_status": "RECRUITING",
+      "contact_name": "Maziar Nikberg, MD, PhD",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "vastmanlands hospital vasteras|vasteras|Sweden",
+      "rank": 16
+    },
+    {
+      "nct_id": "NCT07003906",
+      "title": "Treating Emergency Laparotomy Incisions With Negative Pressure Wound Therapy",
+      "status": "RECRUITING",
+      "first_posted": "2025-06-04",
+      "updated": "2026-07-07",
+      "sponsor": "Uppsala University",
+      "completion": "2035-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[0]",
+            "measure": "Surgical site infections",
+            "time_frame": "14 and 30 days"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Length of stay",
+            "time_frame": "30 days"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT07003906",
+      "facility": "Vrinnevi Hospital",
+      "city": "Norrköping",
+      "country": "Sweden",
+      "site_status": "RECRUITING",
+      "contact_name": "Måns Muhrbeck, MD PhD",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "vrinnevi hospital|norrkoping|Sweden",
+      "rank": 17
+    },
+    {
+      "nct_id": "NCT07132970",
+      "title": "Leakage Rate of Ileo-COlic Sutured Anastomosis After Right Hemicolectomy",
+      "status": "RECRUITING",
+      "first_posted": "2025-08-20",
+      "updated": "2026-06-09",
+      "sponsor": "Aesculap AG",
+      "completion": "2028-03",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Surgical Site infection rate",
+            "time_frame": "30 days and 12 months after surgery"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[3]",
+            "measure": "Length of hospital stay",
+            "time_frame": "day of discharge after surgery"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT07132970",
+      "facility": "AGAPLESION ELISABETHENSTIFT, Klinik für Allgemein- und Viszeralchirurgie",
+      "city": "Darmstadt",
+      "country": "Germany",
+      "site_status": "RECRUITING",
+      "contact_name": "Guido Woeste, Prof. Dr.",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "agaplesion elisabethenstift klinik fur allgemein und viszeralchirurgie|darmstadt|Germany",
+      "rank": 18
+    },
+    {
+      "nct_id": "NCT07132970",
+      "title": "Leakage Rate of Ileo-COlic Sutured Anastomosis After Right Hemicolectomy",
+      "status": "RECRUITING",
+      "first_posted": "2025-08-20",
+      "updated": "2026-06-09",
+      "sponsor": "Aesculap AG",
+      "completion": "2028-03",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Surgical Site infection rate",
+            "time_frame": "30 days and 12 months after surgery"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[3]",
+            "measure": "Length of hospital stay",
+            "time_frame": "day of discharge after surgery"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT07132970",
+      "facility": "Alb-Fils-Klinikum Göppingen, Dept. General Surgery",
+      "city": "Göppingen",
+      "country": "Germany",
+      "site_status": "RECRUITING",
+      "contact_name": "Stefan Riedl, Prof.Dr.med",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "alb fils klinikum goppingen dept general surgery|goppingen|Germany",
+      "rank": 19
+    },
+    {
+      "nct_id": "NCT07132970",
+      "title": "Leakage Rate of Ileo-COlic Sutured Anastomosis After Right Hemicolectomy",
+      "status": "RECRUITING",
+      "first_posted": "2025-08-20",
+      "updated": "2026-06-09",
+      "sponsor": "Aesculap AG",
+      "completion": "2028-03",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Surgical Site infection rate",
+            "time_frame": "30 days and 12 months after surgery"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[3]",
+            "measure": "Length of hospital stay",
+            "time_frame": "day of discharge after surgery"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT07132970",
+      "facility": "Diakonie-Klinikum Landkreis Schwäbisch Hall, Dept. General Surgery",
+      "city": "Schwäbisch Hall",
+      "country": "Germany",
+      "site_status": "RECRUITING",
+      "contact_name": "Markus Golling, Prof. Dr.",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "diakonie klinikum landkreis schwabisch hall dept general surgery|schwabisch hall|Germany",
+      "rank": 20
+    },
+    {
+      "nct_id": "NCT07132970",
+      "title": "Leakage Rate of Ileo-COlic Sutured Anastomosis After Right Hemicolectomy",
+      "status": "RECRUITING",
+      "first_posted": "2025-08-20",
+      "updated": "2026-06-09",
+      "sponsor": "Aesculap AG",
+      "completion": "2028-03",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Surgical Site infection rate",
+            "time_frame": "30 days and 12 months after surgery"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[3]",
+            "measure": "Length of hospital stay",
+            "time_frame": "day of discharge after surgery"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT07132970",
+      "facility": "Städtisches Klinikum Lüneburg, Dept. General Surgery",
+      "city": "Lüneburg",
+      "country": "Germany",
+      "site_status": "RECRUITING",
+      "contact_name": "Tobias Rose, Dr.",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "stadtisches klinikum luneburg dept general surgery|luneburg|Germany",
+      "rank": 21
+    },
+    {
+      "nct_id": "NCT06011187",
+      "title": "Assisted Fluid Management (AFM) System and Postoperative Outcome After High-risk Abdominal Surgery",
+      "status": "COMPLETED",
+      "first_posted": "2023-08-25",
+      "updated": "2026-05-29",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "completion": "2026-03-11",
+      "completion_type": "ACTUAL",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Incidence of a composite of postoperative infection rate within 30-day of surgery.",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[6]",
+            "measure": "Incidence of unplanned hospital re-admission within 30 days after surgery",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[5]",
+            "measure": "Length of stay in the hospital",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT06011187",
+      "facility": "UZ Brussels",
+      "city": "Brussels",
+      "country": "Belgium",
+      "site_status": "NOT_REPORTED",
+      "contact_name": "ALEXANDRE JOOSTEN, MD PhD",
+      "contact_scope": "Study official; contact details in registry",
+      "site_recruiting": 0,
+      "score": 2,
+      "site_key": "uz brussels|brussels|Belgium",
+      "rank": 22
+    },
+    {
+      "nct_id": "NCT06011187",
+      "title": "Assisted Fluid Management (AFM) System and Postoperative Outcome After High-risk Abdominal Surgery",
+      "status": "COMPLETED",
+      "first_posted": "2023-08-25",
+      "updated": "2026-05-29",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "completion": "2026-03-11",
+      "completion_type": "ACTUAL",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Incidence of a composite of postoperative infection rate within 30-day of surgery.",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[6]",
+            "measure": "Incidence of unplanned hospital re-admission within 30 days after surgery",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[5]",
+            "measure": "Length of stay in the hospital",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT06011187",
+      "facility": "BEAUJON",
+      "city": "Paris",
+      "country": "France",
+      "site_status": "NOT_REPORTED",
+      "contact_name": "ALEXANDRE JOOSTEN, MD PhD",
+      "contact_scope": "Study official; contact details in registry",
+      "site_recruiting": 0,
+      "score": 2,
+      "site_key": "beaujon|paris|France",
+      "rank": 23
+    },
+    {
+      "nct_id": "NCT06011187",
+      "title": "Assisted Fluid Management (AFM) System and Postoperative Outcome After High-risk Abdominal Surgery",
+      "status": "COMPLETED",
+      "first_posted": "2023-08-25",
+      "updated": "2026-05-29",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "completion": "2026-03-11",
+      "completion_type": "ACTUAL",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Incidence of a composite of postoperative infection rate within 30-day of surgery.",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[6]",
+            "measure": "Incidence of unplanned hospital re-admission within 30 days after surgery",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[5]",
+            "measure": "Length of stay in the hospital",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT06011187",
+      "facility": "BICETRE",
+      "city": "Le Kremlin-Bicêtre",
+      "country": "France",
+      "site_status": "NOT_REPORTED",
+      "contact_name": "ALEXANDRE JOOSTEN, MD PhD",
+      "contact_scope": "Study official; contact details in registry",
+      "site_recruiting": 0,
+      "score": 2,
+      "site_key": "bicetre|le kremlin bicetre|France",
+      "rank": 24
+    },
+    {
+      "nct_id": "NCT06011187",
+      "title": "Assisted Fluid Management (AFM) System and Postoperative Outcome After High-risk Abdominal Surgery",
+      "status": "COMPLETED",
+      "first_posted": "2023-08-25",
+      "updated": "2026-05-29",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "completion": "2026-03-11",
+      "completion_type": "ACTUAL",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Incidence of a composite of postoperative infection rate within 30-day of surgery.",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[6]",
+            "measure": "Incidence of unplanned hospital re-admission within 30 days after surgery",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[5]",
+            "measure": "Length of stay in the hospital",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT06011187",
+      "facility": "Centre chirurgical Marie Lannelongue",
+      "city": "Le Plessis-Robinson",
+      "country": "France",
+      "site_status": "NOT_REPORTED",
+      "contact_name": "ALEXANDRE JOOSTEN, MD PhD",
+      "contact_scope": "Study official; contact details in registry",
+      "site_recruiting": 0,
+      "score": 2,
+      "site_key": "centre chirurgical marie lannelongue|le plessis robinson|France",
+      "rank": 25
+    },
+    {
+      "nct_id": "NCT06011187",
+      "title": "Assisted Fluid Management (AFM) System and Postoperative Outcome After High-risk Abdominal Surgery",
+      "status": "COMPLETED",
+      "first_posted": "2023-08-25",
+      "updated": "2026-05-29",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "completion": "2026-03-11",
+      "completion_type": "ACTUAL",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Incidence of a composite of postoperative infection rate within 30-day of surgery.",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[6]",
+            "measure": "Incidence of unplanned hospital re-admission within 30 days after surgery",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[5]",
+            "measure": "Length of stay in the hospital",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT06011187",
+      "facility": "Centre hospitalier universitaire de NANCY",
+      "city": "Nancy",
+      "country": "France",
+      "site_status": "NOT_REPORTED",
+      "contact_name": "ALEXANDRE JOOSTEN, MD PhD",
+      "contact_scope": "Study official; contact details in registry",
+      "site_recruiting": 0,
+      "score": 2,
+      "site_key": "centre hospitalier universitaire de nancy|nancy|France",
+      "rank": 26
+    },
+    {
+      "nct_id": "NCT06011187",
+      "title": "Assisted Fluid Management (AFM) System and Postoperative Outcome After High-risk Abdominal Surgery",
+      "status": "COMPLETED",
+      "first_posted": "2023-08-25",
+      "updated": "2026-05-29",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "completion": "2026-03-11",
+      "completion_type": "ACTUAL",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Incidence of a composite of postoperative infection rate within 30-day of surgery.",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[6]",
+            "measure": "Incidence of unplanned hospital re-admission within 30 days after surgery",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[5]",
+            "measure": "Length of stay in the hospital",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT06011187",
+      "facility": "Chu Dijon",
+      "city": "Dijon",
+      "country": "France",
+      "site_status": "NOT_REPORTED",
+      "contact_name": "ALEXANDRE JOOSTEN, MD PhD",
+      "contact_scope": "Study official; contact details in registry",
+      "site_recruiting": 0,
+      "score": 2,
+      "site_key": "chu dijon|dijon|France",
+      "rank": 27
+    },
+    {
+      "nct_id": "NCT06011187",
+      "title": "Assisted Fluid Management (AFM) System and Postoperative Outcome After High-risk Abdominal Surgery",
+      "status": "COMPLETED",
+      "first_posted": "2023-08-25",
+      "updated": "2026-05-29",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "completion": "2026-03-11",
+      "completion_type": "ACTUAL",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Incidence of a composite of postoperative infection rate within 30-day of surgery.",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[6]",
+            "measure": "Incidence of unplanned hospital re-admission within 30 days after surgery",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[5]",
+            "measure": "Length of stay in the hospital",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT06011187",
+      "facility": "Chu Grenoble Alpes",
+      "city": "Grenoble",
+      "country": "France",
+      "site_status": "NOT_REPORTED",
+      "contact_name": "ALEXANDRE JOOSTEN, MD PhD",
+      "contact_scope": "Study official; contact details in registry",
+      "site_recruiting": 0,
+      "score": 2,
+      "site_key": "chu grenoble alpes|grenoble|France",
+      "rank": 28
+    },
+    {
+      "nct_id": "NCT06011187",
+      "title": "Assisted Fluid Management (AFM) System and Postoperative Outcome After High-risk Abdominal Surgery",
+      "status": "COMPLETED",
+      "first_posted": "2023-08-25",
+      "updated": "2026-05-29",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "completion": "2026-03-11",
+      "completion_type": "ACTUAL",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Incidence of a composite of postoperative infection rate within 30-day of surgery.",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[6]",
+            "measure": "Incidence of unplanned hospital re-admission within 30 days after surgery",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[5]",
+            "measure": "Length of stay in the hospital",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT06011187",
+      "facility": "Chu Lille",
+      "city": "Lille",
+      "country": "France",
+      "site_status": "NOT_REPORTED",
+      "contact_name": "ALEXANDRE JOOSTEN, MD PhD",
+      "contact_scope": "Study official; contact details in registry",
+      "site_recruiting": 0,
+      "score": 2,
+      "site_key": "chu lille|lille|France",
+      "rank": 29
+    },
+    {
+      "nct_id": "NCT06011187",
+      "title": "Assisted Fluid Management (AFM) System and Postoperative Outcome After High-risk Abdominal Surgery",
+      "status": "COMPLETED",
+      "first_posted": "2023-08-25",
+      "updated": "2026-05-29",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "completion": "2026-03-11",
+      "completion_type": "ACTUAL",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Incidence of a composite of postoperative infection rate within 30-day of surgery.",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[6]",
+            "measure": "Incidence of unplanned hospital re-admission within 30 days after surgery",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[5]",
+            "measure": "Length of stay in the hospital",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT06011187",
+      "facility": "Chu Toulouse",
+      "city": "Toulouse",
+      "country": "France",
+      "site_status": "NOT_REPORTED",
+      "contact_name": "ALEXANDRE JOOSTEN, MD PhD",
+      "contact_scope": "Study official; contact details in registry",
+      "site_recruiting": 0,
+      "score": 2,
+      "site_key": "chu toulouse|toulouse|France",
+      "rank": 30
+    },
+    {
+      "nct_id": "NCT06011187",
+      "title": "Assisted Fluid Management (AFM) System and Postoperative Outcome After High-risk Abdominal Surgery",
+      "status": "COMPLETED",
+      "first_posted": "2023-08-25",
+      "updated": "2026-05-29",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "completion": "2026-03-11",
+      "completion_type": "ACTUAL",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Incidence of a composite of postoperative infection rate within 30-day of surgery.",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[6]",
+            "measure": "Incidence of unplanned hospital re-admission within 30 days after surgery",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[5]",
+            "measure": "Length of stay in the hospital",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT06011187",
+      "facility": "HEGP",
+      "city": "Paris",
+      "country": "France",
+      "site_status": "NOT_REPORTED",
+      "contact_name": "ALEXANDRE JOOSTEN, MD PhD",
+      "contact_scope": "Study official; contact details in registry",
+      "site_recruiting": 0,
+      "score": 2,
+      "site_key": "hegp|paris|France",
+      "rank": 31
+    },
+    {
+      "nct_id": "NCT06011187",
+      "title": "Assisted Fluid Management (AFM) System and Postoperative Outcome After High-risk Abdominal Surgery",
+      "status": "COMPLETED",
+      "first_posted": "2023-08-25",
+      "updated": "2026-05-29",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "completion": "2026-03-11",
+      "completion_type": "ACTUAL",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Incidence of a composite of postoperative infection rate within 30-day of surgery.",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[6]",
+            "measure": "Incidence of unplanned hospital re-admission within 30 days after surgery",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[5]",
+            "measure": "Length of stay in the hospital",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT06011187",
+      "facility": "Insititut Mutualiste Montsouris",
+      "city": "Paris",
+      "country": "France",
+      "site_status": "NOT_REPORTED",
+      "contact_name": "ALEXANDRE JOOSTEN, MD PhD",
+      "contact_scope": "Study official; contact details in registry",
+      "site_recruiting": 0,
+      "score": 2,
+      "site_key": "insititut mutualiste montsouris|paris|France",
+      "rank": 32
+    },
+    {
+      "nct_id": "NCT06011187",
+      "title": "Assisted Fluid Management (AFM) System and Postoperative Outcome After High-risk Abdominal Surgery",
+      "status": "COMPLETED",
+      "first_posted": "2023-08-25",
+      "updated": "2026-05-29",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "completion": "2026-03-11",
+      "completion_type": "ACTUAL",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Incidence of a composite of postoperative infection rate within 30-day of surgery.",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[6]",
+            "measure": "Incidence of unplanned hospital re-admission within 30 days after surgery",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[5]",
+            "measure": "Length of stay in the hospital",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT06011187",
+      "facility": "La Pitie Salpetriere",
+      "city": "Paris",
+      "country": "France",
+      "site_status": "NOT_REPORTED",
+      "contact_name": "ALEXANDRE JOOSTEN, MD PhD",
+      "contact_scope": "Study official; contact details in registry",
+      "site_recruiting": 0,
+      "score": 2,
+      "site_key": "la pitie salpetriere|paris|France",
+      "rank": 33
+    },
+    {
+      "nct_id": "NCT06011187",
+      "title": "Assisted Fluid Management (AFM) System and Postoperative Outcome After High-risk Abdominal Surgery",
+      "status": "COMPLETED",
+      "first_posted": "2023-08-25",
+      "updated": "2026-05-29",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "completion": "2026-03-11",
+      "completion_type": "ACTUAL",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Incidence of a composite of postoperative infection rate within 30-day of surgery.",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[6]",
+            "measure": "Incidence of unplanned hospital re-admission within 30 days after surgery",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[5]",
+            "measure": "Length of stay in the hospital",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT06011187",
+      "facility": "University Medical Center Hamburg-Eppendorf",
+      "city": "Hamburg",
+      "country": "Germany",
+      "site_status": "NOT_REPORTED",
+      "contact_name": "ALEXANDRE JOOSTEN, MD PhD",
+      "contact_scope": "Study official; contact details in registry",
+      "site_recruiting": 0,
+      "score": 2,
+      "site_key": "university medical center hamburg eppendorf|hamburg|Germany",
+      "rank": 34
+    },
+    {
+      "nct_id": "NCT07003906",
+      "title": "Treating Emergency Laparotomy Incisions With Negative Pressure Wound Therapy",
+      "status": "RECRUITING",
+      "first_posted": "2025-06-04",
+      "updated": "2026-07-07",
+      "sponsor": "Uppsala University",
+      "completion": "2035-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[0]",
+            "measure": "Surgical site infections",
+            "time_frame": "14 and 30 days"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Length of stay",
+            "time_frame": "30 days"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT07003906",
+      "facility": "Mälar Hospital",
+      "city": "Eskilstuna",
+      "country": "Sweden",
+      "site_status": "NOT_YET_RECRUITING",
+      "contact_name": "Carl-Johan Drott, MD PhD",
+      "contact_scope": "Site contact",
+      "site_recruiting": 0,
+      "score": 2,
+      "site_key": "malar hospital|eskilstuna|Sweden",
+      "rank": 35
+    },
+    {
+      "nct_id": "NCT07549880",
+      "title": "The Spotlight Study: Early Identification of Post-Surgical Infections Using Bedside Ultrasound.",
+      "status": "RECRUITING",
+      "first_posted": "2026-04-24",
+      "updated": "2026-04-24",
+      "sponsor": "Slagelse Hospital",
+      "completion": "2027-08-30",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.primaryOutcomes[0]",
+            "measure": "Incidence of surgical site infection (SSI) within 30 days stratified by presence of POCUS-detected subcutaneous fluid",
+            "time_frame": "30 days post-operative"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[3]",
+            "measure": "Rate of 30-day readmissions related to surgical site infection",
+            "time_frame": "Baseline to 30 days post-operative"
+          }
+        ],
+        "length_of_stay": [],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT07549880",
+      "facility": "Copenhagen University Hospital - Herlev & Gentofte",
+      "city": "Herlev",
+      "country": "Denmark",
+      "site_status": "RECRUITING",
+      "contact_name": "Talha Malik, MD",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 2,
+      "site_key": "copenhagen university hospital herlev gentofte|herlev|Denmark",
+      "rank": 36
+    },
+    {
+      "nct_id": "NCT07549880",
+      "title": "The Spotlight Study: Early Identification of Post-Surgical Infections Using Bedside Ultrasound.",
+      "status": "RECRUITING",
+      "first_posted": "2026-04-24",
+      "updated": "2026-04-24",
+      "sponsor": "Slagelse Hospital",
+      "completion": "2027-08-30",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.primaryOutcomes[0]",
+            "measure": "Incidence of surgical site infection (SSI) within 30 days stratified by presence of POCUS-detected subcutaneous fluid",
+            "time_frame": "30 days post-operative"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[3]",
+            "measure": "Rate of 30-day readmissions related to surgical site infection",
+            "time_frame": "Baseline to 30 days post-operative"
+          }
+        ],
+        "length_of_stay": [],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT07549880",
+      "facility": "Slagelse Hospital",
+      "city": "Slagelse",
+      "country": "Denmark",
+      "site_status": "RECRUITING",
+      "contact_name": "Talha Malik, MD",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 2,
+      "site_key": "slagelse hospital|slagelse|Denmark",
+      "rank": 37
+    },
+    {
+      "nct_id": "NCT07549880",
+      "title": "The Spotlight Study: Early Identification of Post-Surgical Infections Using Bedside Ultrasound.",
+      "status": "RECRUITING",
+      "first_posted": "2026-04-24",
+      "updated": "2026-04-24",
+      "sponsor": "Slagelse Hospital",
+      "completion": "2027-08-30",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.primaryOutcomes[0]",
+            "measure": "Incidence of surgical site infection (SSI) within 30 days stratified by presence of POCUS-detected subcutaneous fluid",
+            "time_frame": "30 days post-operative"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[3]",
+            "measure": "Rate of 30-day readmissions related to surgical site infection",
+            "time_frame": "Baseline to 30 days post-operative"
+          }
+        ],
+        "length_of_stay": [],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT07549880",
+      "facility": "Zealand University Hospital - Køge",
+      "city": "Køge",
+      "country": "Denmark",
+      "site_status": "RECRUITING",
+      "contact_name": "Christian P Nolsøe, MD, Ph.D",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 2,
+      "site_key": "zealand university hospital k ge|k ge|Denmark",
+      "rank": 38
+    },
+    {
+      "nct_id": "NCT06569862",
+      "title": "Comparison of the Risk of Surgical Site Infections Between Dressings Stopped at Postoperative Day 1 vs Dressings Stopped at Postoperative Day 6+/-1 After Elective Abdominal Surgery",
+      "status": "RECRUITING",
+      "first_posted": "2024-08-26",
+      "updated": "2026-01-15",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "completion": "2027-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.primaryOutcomes[0]",
+            "measure": "Proportion of superficial surgical site infections (SSI)",
+            "time_frame": "Day 30 post-surgery"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[4]",
+            "measure": "Total length of hospital stay",
+            "time_frame": "30 days post-surgery"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT06569862",
+      "facility": "Hôpital de la Pitié-Salpêtriere - APHP",
+      "city": "Paris",
+      "country": "France",
+      "site_status": "RECRUITING",
+      "contact_name": "Sébastien Gaujoux, Pr",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 2,
+      "site_key": "hopital de la pitie salpetriere aphp|paris|France",
+      "rank": 39
+    }
+  ],
+  "top_three": [
+    {
+      "nct_id": "NCT07823530",
+      "title": "Bioelectrical Response to Preoperative Hydration in Colorectal Surgery",
+      "status": "RECRUITING",
+      "first_posted": "2026-09-16",
+      "updated": "2026-11-25",
+      "sponsor": "University Hospital of Split",
+      "completion": "2033-09-30",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[4]",
+            "measure": "Surgical-Site Infection",
+            "time_frame": "Through postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[9]",
+            "measure": "Number of Participants With Hospital Readmission",
+            "time_frame": "Through postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[7]",
+            "measure": "Length of Hospital Stay",
+            "time_frame": "From colon or rectal resection through discharge from the hospitalization during which the resection was performed, up to 90 days after surgery"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT07823530",
+      "facility": "University Hospital of Split, Department of Surgery",
+      "city": "Split",
+      "country": "Croatia",
+      "site_status": "RECRUITING",
+      "contact_name": "Petra Nizeteo, MD",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 4,
+      "site_key": "university hospital of split department of surgery|split|Croatia",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT07823530"
+      ],
+      "rank": 1
+    },
+    {
+      "nct_id": "NCT05964140",
+      "title": "The MANTRA Trial (MANdibular TRauma and Antibiotic Use)",
+      "status": "RECRUITING",
+      "first_posted": "2023-07-27",
+      "updated": "2026-01-22",
+      "sponsor": "East Lancashire Hospitals NHS Trust",
+      "completion": "2027-12-31",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.primaryOutcomes[0]",
+            "measure": "Surgical Site Infection",
+            "time_frame": "30 days"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[3]",
+            "measure": "Hospital readmission",
+            "time_frame": "30 days"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[1]",
+            "measure": "Length of hospital stay",
+            "time_frame": "14 days, 30 days, 180 days"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT05964140",
+      "facility": "East Lancashire Hospitals NHS Trust",
+      "city": "Blackburn",
+      "country": "United Kingdom",
+      "site_status": "RECRUITING",
+      "contact_name": "Panayiotis Kyzas",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "east lancashire hospitals nhs trust|blackburn|United Kingdom",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT05964140"
+      ],
+      "rank": 2
+    },
+    {
+      "nct_id": "NCT05966961",
+      "title": "Novosyn® CHD vs Polyglactin 910 Suture to Close Wounds After Emergency or Elective Laparotomy or Laparoscopic Surgery",
+      "status": "RECRUITING",
+      "first_posted": "2023-08-01",
+      "updated": "2026-11-18",
+      "sponsor": "Aesculap AG",
+      "completion": "2028-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.primaryOutcomes[0]",
+            "measure": "Frequency of surgical site infection (superficial (A1) and deep (A2)",
+            "time_frame": "until 30 days + 5 days after surgery."
+          },
+          {
+            "field": "outcomesModule.secondaryOutcomes[4]",
+            "measure": "Incidence of SSI (superficial (A1), deep (A2) and organ space (A3)) stratified by wound class",
+            "time_frame": "until 30 days + 5 days after surgery"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[1]",
+            "measure": "Length of hospital stay",
+            "time_frame": "until discharge (approximately 10 days after surgery)"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT05966961",
+      "facility": "ASL TO5",
+      "city": "Chieri",
+      "country": "Italy",
+      "site_status": "RECRUITING",
+      "contact_name": "Caneparo, Dr.",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "asl to5|chieri|Italy",
+      "matching_studies": 1,
+      "study_ids": [
+        "NCT05966961"
+      ],
+      "rank": 3
+    }
+  ],
+  "random_sample": [
+    {
+      "nct_id": "NCT06011187",
+      "title": "Assisted Fluid Management (AFM) System and Postoperative Outcome After High-risk Abdominal Surgery",
+      "status": "COMPLETED",
+      "first_posted": "2023-08-25",
+      "updated": "2026-05-29",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "completion": "2026-03-11",
+      "completion_type": "ACTUAL",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Incidence of a composite of postoperative infection rate within 30-day of surgery.",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[6]",
+            "measure": "Incidence of unplanned hospital re-admission within 30 days after surgery",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[5]",
+            "measure": "Length of stay in the hospital",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT06011187",
+      "facility": "Chu Toulouse",
+      "city": "Toulouse",
+      "country": "France",
+      "site_status": "NOT_REPORTED",
+      "contact_name": "ALEXANDRE JOOSTEN, MD PhD",
+      "contact_scope": "Study official; contact details in registry",
+      "site_recruiting": 0,
+      "score": 2,
+      "site_key": "chu toulouse|toulouse|France",
+      "rank": 30
+    },
+    {
+      "nct_id": "NCT05966961",
+      "title": "Novosyn® CHD vs Polyglactin 910 Suture to Close Wounds After Emergency or Elective Laparotomy or Laparoscopic Surgery",
+      "status": "RECRUITING",
+      "first_posted": "2023-08-01",
+      "updated": "2026-11-18",
+      "sponsor": "Aesculap AG",
+      "completion": "2028-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.primaryOutcomes[0]",
+            "measure": "Frequency of surgical site infection (superficial (A1) and deep (A2)",
+            "time_frame": "until 30 days + 5 days after surgery."
+          },
+          {
+            "field": "outcomesModule.secondaryOutcomes[4]",
+            "measure": "Incidence of SSI (superficial (A1), deep (A2) and organ space (A3)) stratified by wound class",
+            "time_frame": "until 30 days + 5 days after surgery"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[1]",
+            "measure": "Length of hospital stay",
+            "time_frame": "until discharge (approximately 10 days after surgery)"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT05966961",
+      "facility": "Hospital Clínico San Carlos",
+      "city": "Madrid",
+      "country": "Spain",
+      "site_status": "RECRUITING",
+      "contact_name": "Antonio José Torres Garcia, Dr.",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "hospital clinico san carlos|madrid|Spain",
+      "rank": 8
+    },
+    {
+      "nct_id": "NCT05966961",
+      "title": "Novosyn® CHD vs Polyglactin 910 Suture to Close Wounds After Emergency or Elective Laparotomy or Laparoscopic Surgery",
+      "status": "RECRUITING",
+      "first_posted": "2023-08-01",
+      "updated": "2026-11-18",
+      "sponsor": "Aesculap AG",
+      "completion": "2028-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.primaryOutcomes[0]",
+            "measure": "Frequency of surgical site infection (superficial (A1) and deep (A2)",
+            "time_frame": "until 30 days + 5 days after surgery."
+          },
+          {
+            "field": "outcomesModule.secondaryOutcomes[4]",
+            "measure": "Incidence of SSI (superficial (A1), deep (A2) and organ space (A3)) stratified by wound class",
+            "time_frame": "until 30 days + 5 days after surgery"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[1]",
+            "measure": "Length of hospital stay",
+            "time_frame": "until discharge (approximately 10 days after surgery)"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT05966961",
+      "facility": "Policlinico di Bari",
+      "city": "Bari",
+      "country": "Italy",
+      "site_status": "RECRUITING",
+      "contact_name": "Silvia Malerba, Dr.",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "policlinico di bari|bari|Italy",
+      "rank": 7
+    },
+    {
+      "nct_id": "NCT07823530",
+      "title": "Bioelectrical Response to Preoperative Hydration in Colorectal Surgery",
+      "status": "RECRUITING",
+      "first_posted": "2026-09-16",
+      "updated": "2026-11-25",
+      "sponsor": "University Hospital of Split",
+      "completion": "2033-09-30",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[4]",
+            "measure": "Surgical-Site Infection",
+            "time_frame": "Through postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[9]",
+            "measure": "Number of Participants With Hospital Readmission",
+            "time_frame": "Through postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[7]",
+            "measure": "Length of Hospital Stay",
+            "time_frame": "From colon or rectal resection through discharge from the hospitalization during which the resection was performed, up to 90 days after surgery"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT07823530",
+      "facility": "University Hospital of Split, Department of Surgery",
+      "city": "Split",
+      "country": "Croatia",
+      "site_status": "RECRUITING",
+      "contact_name": "Petra Nizeteo, MD",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 4,
+      "site_key": "university hospital of split department of surgery|split|Croatia",
+      "rank": 1
+    },
+    {
+      "nct_id": "NCT06011187",
+      "title": "Assisted Fluid Management (AFM) System and Postoperative Outcome After High-risk Abdominal Surgery",
+      "status": "COMPLETED",
+      "first_posted": "2023-08-25",
+      "updated": "2026-05-29",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "completion": "2026-03-11",
+      "completion_type": "ACTUAL",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Incidence of a composite of postoperative infection rate within 30-day of surgery.",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[6]",
+            "measure": "Incidence of unplanned hospital re-admission within 30 days after surgery",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[5]",
+            "measure": "Length of stay in the hospital",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT06011187",
+      "facility": "Centre hospitalier universitaire de NANCY",
+      "city": "Nancy",
+      "country": "France",
+      "site_status": "NOT_REPORTED",
+      "contact_name": "ALEXANDRE JOOSTEN, MD PhD",
+      "contact_scope": "Study official; contact details in registry",
+      "site_recruiting": 0,
+      "score": 2,
+      "site_key": "centre hospitalier universitaire de nancy|nancy|France",
+      "rank": 26
+    },
+    {
+      "nct_id": "NCT06011187",
+      "title": "Assisted Fluid Management (AFM) System and Postoperative Outcome After High-risk Abdominal Surgery",
+      "status": "COMPLETED",
+      "first_posted": "2023-08-25",
+      "updated": "2026-05-29",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "completion": "2026-03-11",
+      "completion_type": "ACTUAL",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Incidence of a composite of postoperative infection rate within 30-day of surgery.",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[6]",
+            "measure": "Incidence of unplanned hospital re-admission within 30 days after surgery",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[5]",
+            "measure": "Length of stay in the hospital",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT06011187",
+      "facility": "Centre chirurgical Marie Lannelongue",
+      "city": "Le Plessis-Robinson",
+      "country": "France",
+      "site_status": "NOT_REPORTED",
+      "contact_name": "ALEXANDRE JOOSTEN, MD PhD",
+      "contact_scope": "Study official; contact details in registry",
+      "site_recruiting": 0,
+      "score": 2,
+      "site_key": "centre chirurgical marie lannelongue|le plessis robinson|France",
+      "rank": 25
+    },
+    {
+      "nct_id": "NCT06011187",
+      "title": "Assisted Fluid Management (AFM) System and Postoperative Outcome After High-risk Abdominal Surgery",
+      "status": "COMPLETED",
+      "first_posted": "2023-08-25",
+      "updated": "2026-05-29",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "completion": "2026-03-11",
+      "completion_type": "ACTUAL",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Incidence of a composite of postoperative infection rate within 30-day of surgery.",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[6]",
+            "measure": "Incidence of unplanned hospital re-admission within 30 days after surgery",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[5]",
+            "measure": "Length of stay in the hospital",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT06011187",
+      "facility": "BICETRE",
+      "city": "Le Kremlin-Bicêtre",
+      "country": "France",
+      "site_status": "NOT_REPORTED",
+      "contact_name": "ALEXANDRE JOOSTEN, MD PhD",
+      "contact_scope": "Study official; contact details in registry",
+      "site_recruiting": 0,
+      "score": 2,
+      "site_key": "bicetre|le kremlin bicetre|France",
+      "rank": 24
+    },
+    {
+      "nct_id": "NCT05966961",
+      "title": "Novosyn® CHD vs Polyglactin 910 Suture to Close Wounds After Emergency or Elective Laparotomy or Laparoscopic Surgery",
+      "status": "RECRUITING",
+      "first_posted": "2023-08-01",
+      "updated": "2026-11-18",
+      "sponsor": "Aesculap AG",
+      "completion": "2028-12",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.primaryOutcomes[0]",
+            "measure": "Frequency of surgical site infection (superficial (A1) and deep (A2)",
+            "time_frame": "until 30 days + 5 days after surgery."
+          },
+          {
+            "field": "outcomesModule.secondaryOutcomes[4]",
+            "measure": "Incidence of SSI (superficial (A1), deep (A2) and organ space (A3)) stratified by wound class",
+            "time_frame": "until 30 days + 5 days after surgery"
+          }
+        ],
+        "readmission": [],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[1]",
+            "measure": "Length of hospital stay",
+            "time_frame": "until discharge (approximately 10 days after surgery)"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 1,
+      "source_url": "https://clinicaltrials.gov/study/NCT05966961",
+      "facility": "Fondazione Ospedale Evangelico Betania",
+      "city": "Naples",
+      "country": "Italy",
+      "site_status": "RECRUITING",
+      "contact_name": "Sonja Chiappeta, Dr.",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 3,
+      "site_key": "fondazione ospedale evangelico betania|naples|Italy",
+      "rank": 4
+    },
+    {
+      "nct_id": "NCT07549880",
+      "title": "The Spotlight Study: Early Identification of Post-Surgical Infections Using Bedside Ultrasound.",
+      "status": "RECRUITING",
+      "first_posted": "2026-04-24",
+      "updated": "2026-04-24",
+      "sponsor": "Slagelse Hospital",
+      "completion": "2027-08-30",
+      "completion_type": "ESTIMATED",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.primaryOutcomes[0]",
+            "measure": "Incidence of surgical site infection (SSI) within 30 days stratified by presence of POCUS-detected subcutaneous fluid",
+            "time_frame": "30 days post-operative"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[3]",
+            "measure": "Rate of 30-day readmissions related to surgical site infection",
+            "time_frame": "Baseline to 30 days post-operative"
+          }
+        ],
+        "length_of_stay": [],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 1,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT07549880",
+      "facility": "Zealand University Hospital - Køge",
+      "city": "Køge",
+      "country": "Denmark",
+      "site_status": "RECRUITING",
+      "contact_name": "Christian P Nolsøe, MD, Ph.D",
+      "contact_scope": "Site contact",
+      "site_recruiting": 1,
+      "score": 2,
+      "site_key": "zealand university hospital k ge|k ge|Denmark",
+      "rank": 38
+    },
+    {
+      "nct_id": "NCT06011187",
+      "title": "Assisted Fluid Management (AFM) System and Postoperative Outcome After High-risk Abdominal Surgery",
+      "status": "COMPLETED",
+      "first_posted": "2023-08-25",
+      "updated": "2026-05-29",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "completion": "2026-03-11",
+      "completion_type": "ACTUAL",
+      "outcomes": {
+        "infection_30d": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[2]",
+            "measure": "Incidence of a composite of postoperative infection rate within 30-day of surgery.",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "readmission": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[6]",
+            "measure": "Incidence of unplanned hospital re-admission within 30 days after surgery",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "length_of_stay": [
+          {
+            "field": "outcomesModule.secondaryOutcomes[5]",
+            "measure": "Length of stay in the hospital",
+            "time_frame": "Postoperative day 30"
+          }
+        ],
+        "icu_admission": [],
+        "diagnosis_timing": []
+      },
+      "endpoint_count": 2,
+      "recent_update": 0,
+      "source_url": "https://clinicaltrials.gov/study/NCT06011187",
+      "facility": "La Pitie Salpetriere",
+      "city": "Paris",
+      "country": "France",
+      "site_status": "NOT_REPORTED",
+      "contact_name": "ALEXANDRE JOOSTEN, MD PhD",
+      "contact_scope": "Study official; contact details in registry",
+      "site_recruiting": 0,
+      "score": 2,
+      "site_key": "la pitie salpetriere|paris|France",
+      "rank": 33
+    }
+  ],
+  "scope_countries": [
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czech Republic",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Liechtenstein",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Netherlands",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden",
+    "Switzerland",
+    "United Kingdom"
+  ],
+  "labels": {
+    "readmission": "Readmission",
+    "length_of_stay": "Hospital stay",
+    "icu_admission": "ICU admission",
+    "diagnosis_timing": "Infection diagnosis timing"
+  }
+}

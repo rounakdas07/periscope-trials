@@ -1,0 +1,21 @@
+{
+  "as_of": "2026-11-28",
+  "note": "Transparent name-normalisation rules for organisations publicly named by Healthplus.ai. These rules are applied to every row; no trial or candidate is manually selected. Undisclosed partnerships and unrecognised aliases remain unknown.",
+  "sources": [
+    "https://www.healthplus.ai/partners",
+    "https://www.healthplus.ai/",
+    "https://www.healthplus.ai/resources"
+  ],
+  "rules": [
+    {"label":"Amsterdam UMC / AMC", "country":"Netherlands", "pattern":"amsterdam.*(?:umc|university medical)|(?:amc|vumc).*amsterdam|academisch medisch centrum|vu university medical", "city_pattern":"", "source":"https://www.healthplus.ai/partners"},
+    {"label":"Amsterdam UMC / AMC", "country":"Netherlands", "pattern":"academic medical cent|\\bamc\\b|\\bvumc\\b", "city_pattern":"amsterdam", "source":"https://www.healthplus.ai/partners"},
+    {"label":"Leiden University Medical Center", "country":"Netherlands", "pattern":"\\blumc\\b|leiden.*(?:medical|medisch|university)", "city_pattern":"", "source":"https://www.healthplus.ai/partners"},
+    {"label":"Rigshospitalet", "country":"Denmark", "pattern":"rigs?hospitalet", "city_pattern":"", "source":"https://www.healthplus.ai/partners"},
+    {"label":"Ziekenhuis Oost-Limburg", "country":"Belgium", "pattern":"oost.limburg|\\bzol\\b", "city_pattern":"", "source":"https://www.healthplus.ai/partners"},
+    {"label":"Radboud UMC", "country":"Netherlands", "pattern":"radboud", "city_pattern":"", "source":"https://www.healthplus.ai/"},
+    {"label":"Heilig Hartziekenhuis Mol", "country":"Belgium", "pattern":"hart|heart", "city_pattern":"^mol$", "source":"https://www.healthplus.ai/"},
+    {"label":"Jessa Hospital", "country":"Belgium", "pattern":"jessa", "city_pattern":"", "source":"https://www.healthplus.ai/"},
+    {"label":"Deventer Ziekenhuis", "country":"Netherlands", "pattern":"deventer", "city_pattern":"", "source":"https://www.healthplus.ai/"},
+    {"label":"Medisch Spectrum Twente", "country":"Netherlands", "pattern":"medisch spectrum twente|medical spectrum twente|\\bmst\\b", "city_pattern":"", "source":"https://www.healthplus.ai/resources"}
+  ]
+}
